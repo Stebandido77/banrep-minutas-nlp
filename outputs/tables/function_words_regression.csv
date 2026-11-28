@@ -1,0 +1,17 @@
+core_version,variant,role,quantity,estimate,ci_low,ci_high,n_minutes_pre,n_minutes_soto,n_minutes_post,rank_deficient
+v2,principal (D28): MTLD,principal,cambio de nivel en la entrada (Soto − pre),7.65393,-2.08592,17.3938,59,24,39,False
+v2,principal (D28): MTLD,principal,durante − después en la salida (Soto − post),21.07,12.4431,29.697,59,24,39,False
+v2,(a) MTLD sin «de»,robustez,cambio de nivel en la entrada (Soto − pre),21.6935,9.63997,33.7471,59,24,39,False
+v2,(a) MTLD sin «de»,robustez,durante − después en la salida (Soto − post),18.38,5.88287,30.8771,59,24,39,False
+v2,(b) MTLD solo palabras de contenido,robustez,cambio de nivel en la entrada (Soto − pre),106.783,39.5622,174.003,41,9,39,False
+v2,(b) MTLD solo palabras de contenido,robustez,durante − después en la salida (Soto − post),71.4152,29.9881,112.842,41,9,39,False
+v2,(c) MTLD con «de» por 1.000 como covariable,robustez,cambio de nivel en la entrada (Soto − pre),6.84585,-1.63186,15.3236,59,24,39,False
+v2,(c) MTLD con «de» por 1.000 como covariable,robustez,durante − después en la salida (Soto − post),13.8567,5.14562,22.5679,59,24,39,False
+v1,principal (D28): MTLD,robustez,cambio de nivel en la entrada (Soto − pre),7.81461,-1.88155,17.5108,59,24,39,False
+v1,principal (D28): MTLD,robustez,durante − después en la salida (Soto − post),22.9767,14.1429,31.8105,59,24,39,False
+v1,(a) MTLD sin «de»,robustez,cambio de nivel en la entrada (Soto − pre),21.5324,9.35696,33.7079,59,24,39,False
+v1,(a) MTLD sin «de»,robustez,durante − después en la salida (Soto − post),20.308,5.61657,34.9994,59,24,39,False
+v1,(b) MTLD solo palabras de contenido,robustez,cambio de nivel en la entrada (Soto − pre),105.456,38.3045,172.608,41,9,39,False
+v1,(b) MTLD solo palabras de contenido,robustez,durante − después en la salida (Soto − post),76.6628,35.6324,117.693,41,9,39,False
+v1,(c) MTLD con «de» por 1.000 como covariable,robustez,cambio de nivel en la entrada (Soto − pre),7.01991,-1.42119,15.461,59,24,39,False
+v1,(c) MTLD con «de» por 1.000 como covariable,robustez,durante − después en la salida (Soto − post),15.7356,6.97858,24.4926,59,24,39,False

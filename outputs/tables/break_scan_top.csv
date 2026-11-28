@@ -1,0 +1,37 @@
+core_version,metric,spec,rank,meeting_date,wald,estimate,above_andrews_5pct,nearest_event,days_from_event,days_from_soto_entry,days_from_soto_exit,role,soto_period,pandemic_window
+v2,mtld (minuta),sin efectos fijos de formato,1,2017-12-14,39.3333,18.4638,True,"Junta: Adolfo Meisel (exit, codirector)",-198,-224,-1352,robustez,antes,no
+v2,mtld (minuta),sin efectos fijos de formato,2,2017-06-30,21.7321,16.1877,True,"Junta: Gerardo Hernández (entry, codirector)",107,-391,-1519,robustez,antes,no
+v2,mtld (minuta),sin efectos fijos de formato,3,2022-01-28,19.0397,-14.0887,True,"Junta: Alberto Carrasquilla (entry, codirector)",149,1282,154,robustez,después,sí
+v2,mtld (minuta),con efectos fijos de formato,1,2021-12-17,28.8794,-18.1643,True,"Junta: Alberto Carrasquilla (entry, codirector)",107,1240,112,robustez,después,sí
+v2,mtld (minuta),con efectos fijos de formato,2,2018-12-21,21.3294,14.2017,True,"Junta: Mauricio Cárdenas (exit, minhacienda)",136,148,-980,robustez,soto,no
+v2,mtld (minuta),con efectos fijos de formato,3,2018-01-29,19.172,13.8232,True,"Junta: Adolfo Meisel (exit, codirector)",-152,-178,-1306,robustez,antes,no
+v2,mattr (minuta),sin efectos fijos de formato,1,2017-07-27,26.7075,0.0389315,True,"Junta: Gerardo Hernández (entry, codirector)",134,-364,-1492,robustez,antes,no
+v2,mattr (minuta),sin efectos fijos de formato,2,2018-06-29,21.9434,0.0383723,True,"Junta: Adolfo Meisel (exit, codirector)",-1,-27,-1155,robustez,antes,no
+v2,mattr (minuta),sin efectos fijos de formato,3,2022-01-28,20.603,-0.0315987,True,"Junta: Alberto Carrasquilla (entry, codirector)",149,1282,154,robustez,después,sí
+v2,mattr (minuta),con efectos fijos de formato,1,2021-12-17,32.0353,-0.0386917,True,"Junta: Alberto Carrasquilla (entry, codirector)",107,1240,112,robustez,después,sí
+v2,mattr (minuta),con efectos fijos de formato,2,2018-06-29,19.9414,0.0331404,True,"Junta: Adolfo Meisel (exit, codirector)",-1,-27,-1155,robustez,antes,no
+v2,mattr (minuta),con efectos fijos de formato,3,2022-10-28,10.6307,-0.0301039,True,"Junta: Alberto Carrasquilla (exit, codirector)",-27,1555,427,robustez,después,no
+v2,ttr (segmento),sin efectos fijos de formato,1,2014-06-20,17.3882,-0.0347453,True,formato: standard_2014,21,-1497,-2625,robustez,antes,no
+v2,ttr (segmento),sin efectos fijos de formato,2,2017-07-27,17.0356,0.0325919,True,"Junta: Gerardo Hernández (entry, codirector)",134,-364,-1492,robustez,antes,no
+v2,ttr (segmento),sin efectos fijos de formato,3,2015-01-30,14.1682,-0.0293909,True,formato: standard_2014,245,-1273,-2401,robustez,antes,no
+v2,ttr (segmento),con efectos fijos de formato,1,2021-09-30,9.50404,-0.042466,True,"Junta: Alberto Carrasquilla (entry, codirector)",29,1162,34,robustez,después,sí
+v2,ttr (segmento),con efectos fijos de formato,2,2022-03-31,8.26554,-0.029662,False,"Junta: José Manuel Restrepo (exit, minhacienda)",-129,1344,216,robustez,después,sí
+v2,ttr (segmento),con efectos fijos de formato,3,2017-07-27,7.56964,0.0228494,False,"Junta: Gerardo Hernández (entry, codirector)",134,-364,-1492,robustez,antes,no
+v1,mtld (minuta),sin efectos fijos de formato,1,2017-12-14,39.1388,18.6847,True,"Junta: Adolfo Meisel (exit, codirector)",-198,-224,-1352,robustez,antes,no
+v1,mtld (minuta),sin efectos fijos de formato,2,2017-06-30,21.6206,16.354,True,"Junta: Gerardo Hernández (entry, codirector)",107,-391,-1519,robustez,antes,no
+v1,mtld (minuta),sin efectos fijos de formato,3,2022-01-28,18.7316,-14.8342,True,"Junta: Alberto Carrasquilla (entry, codirector)",149,1282,154,robustez,después,sí
+v1,mtld (minuta),con efectos fijos de formato,1,2021-12-17,29.9748,-19.5536,True,"Junta: Alberto Carrasquilla (entry, codirector)",107,1240,112,robustez,después,sí
+v1,mtld (minuta),con efectos fijos de formato,2,2018-12-21,20.8094,14.4174,True,"Junta: Mauricio Cárdenas (exit, minhacienda)",136,148,-980,robustez,soto,no
+v1,mtld (minuta),con efectos fijos de formato,3,2018-01-29,18.6689,14.0823,True,"Junta: Adolfo Meisel (exit, codirector)",-152,-178,-1306,robustez,antes,no
+v1,mattr (minuta),sin efectos fijos de formato,1,2017-07-27,26.7435,0.0391577,True,"Junta: Gerardo Hernández (entry, codirector)",134,-364,-1492,robustez,antes,no
+v1,mattr (minuta),sin efectos fijos de formato,2,2018-06-29,22.1123,0.0386365,True,"Junta: Adolfo Meisel (exit, codirector)",-1,-27,-1155,robustez,antes,no
+v1,mattr (minuta),sin efectos fijos de formato,3,2022-01-28,21.1017,-0.0326473,True,"Junta: Alberto Carrasquilla (entry, codirector)",149,1282,154,robustez,después,sí
+v1,mattr (minuta),con efectos fijos de formato,1,2021-12-17,34.4034,-0.0403791,True,"Junta: Alberto Carrasquilla (entry, codirector)",107,1240,112,robustez,después,sí
+v1,mattr (minuta),con efectos fijos de formato,2,2018-06-29,19.8037,0.0334027,True,"Junta: Adolfo Meisel (exit, codirector)",-1,-27,-1155,robustez,antes,no
+v1,mattr (minuta),con efectos fijos de formato,3,2017-07-27,10.5141,0.0272582,True,"Junta: Gerardo Hernández (entry, codirector)",134,-364,-1492,robustez,antes,no
+v1,ttr (segmento),sin efectos fijos de formato,1,2017-07-27,17.2733,0.0328561,True,"Junta: Gerardo Hernández (entry, codirector)",134,-364,-1492,robustez,antes,no
+v1,ttr (segmento),sin efectos fijos de formato,2,2014-06-20,17.2117,-0.0346609,True,formato: standard_2014,21,-1497,-2625,robustez,antes,no
+v1,ttr (segmento),sin efectos fijos de formato,3,2015-01-30,14.0678,-0.0293384,True,formato: standard_2014,245,-1273,-2401,robustez,antes,no
+v1,ttr (segmento),con efectos fijos de formato,1,2021-09-30,18.318,-0.0464903,True,"Junta: Alberto Carrasquilla (entry, codirector)",29,1162,34,robustez,después,sí
+v1,ttr (segmento),con efectos fijos de formato,2,2022-03-31,11.9996,-0.0333828,True,"Junta: José Manuel Restrepo (exit, minhacienda)",-129,1344,216,robustez,después,sí
+v1,ttr (segmento),con efectos fijos de formato,3,2017-07-27,7.96746,0.0233825,False,"Junta: Gerardo Hernández (entry, codirector)",134,-364,-1492,robustez,antes,no

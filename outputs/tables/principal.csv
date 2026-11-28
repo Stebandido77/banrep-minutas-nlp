@@ -1,0 +1,13 @@
+core_version,metric,quantity,estimate,ci_low,ci_high,n_minutes_pre,n_minutes_soto,n_minutes_post,placebo_percentile_random_dates,placebo_percentile_post_period,placebo_support,role
+v2,mtld (minuta),cambio de nivel en la entrada (Soto − pre),7.65393,-2.08592,17.3938,59,24,39,16.8,3.8,,principal
+v2,mtld (minuta),durante − después en la salida (Soto − post),21.07,12.4431,29.697,59,24,39,3.2,0,respalda,principal
+v2,mattr (minuta),cambio de nivel en la entrada (Soto − pre),0.0199038,0.000530337,0.0392773,61,26,39,89.8,100,,principal
+v2,mattr (minuta),durante − después en la salida (Soto − post),0.0365345,0.0187913,0.0542777,61,26,39,32.2,16.2,no,principal
+v2,ttr (segmento),cambio de nivel en la entrada (Soto − pre),0.000798002,-0.0253179,0.0269139,61,26,39,88.6,97.6,,principal
+v2,ttr (segmento),durante − después en la salida (Soto − post),0.04218,0.0144308,0.0699292,61,26,39,14.8,6.4,no,principal
+v1,mtld (minuta),cambio de nivel en la entrada (Soto − pre),7.81461,-1.88155,17.5108,59,24,39,16.4,3.8,,robustez
+v1,mtld (minuta),durante − después en la salida (Soto − post),22.9767,14.1429,31.8105,59,24,39,3.2,0,respalda,robustez
+v1,mattr (minuta),cambio de nivel en la entrada (Soto − pre),0.019972,0.000572603,0.0393714,61,26,39,89.8,100,,robustez
+v1,mattr (minuta),durante − después en la salida (Soto − post),0.0370134,0.0191169,0.0549099,61,26,39,32.2,16.2,no,robustez
+v1,ttr (segmento),cambio de nivel en la entrada (Soto − pre),0.000948363,-0.0251695,0.0270662,61,26,39,88.6,97.6,,robustez
+v1,ttr (segmento),durante − después en la salida (Soto − post),0.046657,0.0245709,0.068743,61,26,39,11.2,0,en parte,robustez

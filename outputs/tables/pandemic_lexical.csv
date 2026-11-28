@@ -1,0 +1,25 @@
+core_version,text,role,metric,quantity,estimate,ci_low,ci_high,n_minutes_pre,n_minutes_soto,n_minutes_post
+v2,con términos de pandemia,robustez,mtld (minuta),cambio de nivel en la entrada (Soto − pre),7.65393,-2.08592,17.3938,59,24,39
+v2,con términos de pandemia,robustez,mtld (minuta),durante − después en la salida (Soto − post),21.07,12.4431,29.697,59,24,39
+v2,sin términos de pandemia,robustez,mtld (minuta),cambio de nivel en la entrada (Soto − pre),8.72946,-0.551139,18.0101,59,24,39
+v2,sin términos de pandemia,robustez,mtld (minuta),durante − después en la salida (Soto − post),20.6582,12.1463,29.1701,59,24,39
+v2,con términos de pandemia,robustez,mattr (minuta),cambio de nivel en la entrada (Soto − pre),0.0199038,0.000530337,0.0392773,61,26,39
+v2,con términos de pandemia,robustez,mattr (minuta),durante − después en la salida (Soto − post),0.0365345,0.0187913,0.0542777,61,26,39
+v2,sin términos de pandemia,robustez,mattr (minuta),cambio de nivel en la entrada (Soto − pre),0.021307,0.00324285,0.0393712,61,26,39
+v2,sin términos de pandemia,robustez,mattr (minuta),durante − después en la salida (Soto − post),0.0355684,0.0180034,0.0531334,61,26,39
+v2,con términos de pandemia,robustez,ttr (segmento),cambio de nivel en la entrada (Soto − pre),0.000798002,-0.0253179,0.0269139,61,26,39
+v2,con términos de pandemia,robustez,ttr (segmento),durante − después en la salida (Soto − post),0.04218,0.0144308,0.0699292,61,26,39
+v2,sin términos de pandemia,robustez,ttr (segmento),cambio de nivel en la entrada (Soto − pre),0.00174053,-0.0240688,0.0275499,61,26,39
+v2,sin términos de pandemia,robustez,ttr (segmento),durante − después en la salida (Soto − post),0.0396509,0.0144115,0.0648903,61,26,39
+v1,con términos de pandemia,robustez,mtld (minuta),cambio de nivel en la entrada (Soto − pre),7.81461,-1.88155,17.5108,59,24,39
+v1,con términos de pandemia,robustez,mtld (minuta),durante − después en la salida (Soto − post),22.9767,14.1429,31.8105,59,24,39
+v1,sin términos de pandemia,robustez,mtld (minuta),cambio de nivel en la entrada (Soto − pre),8.88797,-0.365091,18.141,59,24,39
+v1,sin términos de pandemia,robustez,mtld (minuta),durante − después en la salida (Soto − post),22.2647,13.6751,30.8544,59,24,39
+v1,con términos de pandemia,robustez,mattr (minuta),cambio de nivel en la entrada (Soto − pre),0.019972,0.000572603,0.0393714,61,26,39
+v1,con términos de pandemia,robustez,mattr (minuta),durante − después en la salida (Soto − post),0.0370134,0.0191169,0.0549099,61,26,39
+v1,sin términos de pandemia,robustez,mattr (minuta),cambio de nivel en la entrada (Soto − pre),0.0213614,0.00326931,0.0394535,61,26,39
+v1,sin términos de pandemia,robustez,mattr (minuta),durante − después en la salida (Soto − post),0.0360933,0.0183037,0.053883,61,26,39
+v1,con términos de pandemia,robustez,ttr (segmento),cambio de nivel en la entrada (Soto − pre),0.000948363,-0.0251695,0.0270662,61,26,39
+v1,con términos de pandemia,robustez,ttr (segmento),durante − después en la salida (Soto − post),0.046657,0.0245709,0.068743,61,26,39
+v1,sin términos de pandemia,robustez,ttr (segmento),cambio de nivel en la entrada (Soto − pre),0.00156778,-0.024346,0.0274816,61,26,39
+v1,sin términos de pandemia,robustez,ttr (segmento),durante − después en la salida (Soto − post),0.0456914,0.0229756,0.0684073,61,26,39

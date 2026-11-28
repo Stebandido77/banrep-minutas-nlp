@@ -1,0 +1,7 @@
+core_version,group,n_minutes,de_per_1000,de_per_1000_min,de_per_1000_max,function_word_share,function_word_share_min,function_word_share_max,mean_sentence_length_core_clean,mean_sentence_length_core_clean_min,mean_sentence_length_core_clean_max,n_tokens_core_clean,n_tokens_core_clean_min,n_tokens_core_clean_max,mtld_core_clean,mtld_core_clean_min,mtld_core_clean_max
+v2,"periodo 2018-2021, formatos anteriores a 2021",24,95.1441,76.3889,129.87,49.3014,46.1111,52.0725,29.188,21.4615,38.5,362.542,77,637,65.0034,47.615,88.3567
+v2,"periodo 2018-2021, formato de 2021 (abr., jun. y jul. de 2021)",3,93.9034,88.8554,97.7131,49.9621,48.3434,50.9356,33.7539,31.619,35.2857,546.333,481,664,72.3499,60.9489,90.3286
+v2,"después, formato de 2021",39,102.233,71.5152,129.973,50.6217,48.5747,53.4005,35.7918,28.0556,45.9444,889.385,456,1358,58.7408,47.6889,76.398
+v1,"periodo 2018-2021, formatos anteriores a 2021",24,94.9895,76.3889,129.87,49.2834,46.1111,52.0725,29.2368,21.4615,38.5,360.708,77,637,65.0079,47.615,88.3567
+v1,"periodo 2018-2021, formato de 2021 (abr., jun. y jul. de 2021)",3,93.8654,87.6923,98.4683,50.165,48.4615,51.2035,34.9102,32.5,37.0769,529.667,457,650,74.2308,60.3565,92.8571
+v1,"después, formato de 2021",39,102.24,71.5152,129.973,50.6256,48.5747,53.4005,35.8057,28.0556,45.9444,888.897,456,1358,58.7024,47.6889,76.398

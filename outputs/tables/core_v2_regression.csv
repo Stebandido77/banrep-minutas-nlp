@@ -1,0 +1,25 @@
+comparison,core,quantity,estimate,ci_low,ci_high,n_minutes_soto,n_minutes_post
+principal: MTLD,v1,cambio de nivel en la entrada (Soto − pre),7.81461,-1.88155,17.5108,24,39
+principal: MTLD,v1,durante − después en la salida (Soto − post),22.9767,14.1429,31.8105,24,39
+principal: MTLD,v2,cambio de nivel en la entrada (Soto − pre),7.65393,-2.08592,17.3938,24,39
+principal: MTLD,v2,durante − después en la salida (Soto − post),21.07,12.4431,29.697,24,39
+principal: MATTR,v1,cambio de nivel en la entrada (Soto − pre),0.019972,0.000572603,0.0393714,26,39
+principal: MATTR,v1,durante − después en la salida (Soto − post),0.0370134,0.0191169,0.0549099,26,39
+principal: MATTR,v2,cambio de nivel en la entrada (Soto − pre),0.0199038,0.000530337,0.0392773,26,39
+principal: MATTR,v2,durante − después en la salida (Soto − post),0.0365345,0.0187913,0.0542777,26,39
+principal: TTR por segmento,v1,cambio de nivel en la entrada (Soto − pre),0.000948363,-0.0251695,0.0270662,26,39
+principal: TTR por segmento,v1,durante − después en la salida (Soto − post),0.046657,0.0245709,0.068743,26,39
+principal: TTR por segmento,v2,cambio de nivel en la entrada (Soto − pre),0.000798002,-0.0253179,0.0269139,26,39
+principal: TTR por segmento,v2,durante − después en la salida (Soto − post),0.04218,0.0144308,0.0699292,26,39
+D35 (a) MTLD sin «de»,v1,cambio de nivel en la entrada (Soto − pre),21.5324,9.35696,33.7079,24,39
+D35 (a) MTLD sin «de»,v1,durante − después en la salida (Soto − post),20.308,5.61657,34.9994,24,39
+D35 (a) MTLD sin «de»,v2,cambio de nivel en la entrada (Soto − pre),21.6935,9.63997,33.7471,24,39
+D35 (a) MTLD sin «de»,v2,durante − después en la salida (Soto − post),18.38,5.88287,30.8771,24,39
+D35 (b) MTLD solo palabras de contenido,v1,cambio de nivel en la entrada (Soto − pre),105.456,38.3045,172.608,9,39
+D35 (b) MTLD solo palabras de contenido,v1,durante − después en la salida (Soto − post),76.6628,35.6324,117.693,9,39
+D35 (b) MTLD solo palabras de contenido,v2,cambio de nivel en la entrada (Soto − pre),106.783,39.5622,174.003,9,39
+D35 (b) MTLD solo palabras de contenido,v2,durante − después en la salida (Soto − post),71.4152,29.9881,112.842,9,39
+D35 (c) MTLD con «de» como covariable,v1,cambio de nivel en la entrada (Soto − pre),7.01991,-1.42119,15.461,24,39
+D35 (c) MTLD con «de» como covariable,v1,durante − después en la salida (Soto − post),15.7356,6.97858,24.4926,24,39
+D35 (c) MTLD con «de» como covariable,v2,cambio de nivel en la entrada (Soto − pre),6.84585,-1.63186,15.3236,24,39
+D35 (c) MTLD con «de» como covariable,v2,durante − después en la salida (Soto − post),13.8567,5.14562,22.5679,24,39

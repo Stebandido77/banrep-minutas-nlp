@@ -1,0 +1,73 @@
+core_version,metric,break,null,observed,observed_n_before,observed_n_after,n_null,n_distinct_cuts,percentile,p_two_sided,p_one_sided,role
+v2,mtld (minuta),entrada,a. fechas aleatorias,-10.6311,8,8,500,84,16.8,0.219561,0.169661,robustez
+v2,mtld (minuta),salida,a. fechas aleatorias,-16.6249,8,8,500,84,3.2,0.0499002,0.0339321,robustez
+v2,mtld (minuta),entrada,a'. todos los cortes (exhaustivo),-10.6311,8,8,85,85,14.1176,0.186047,0.151163,robustez
+v2,mtld (minuta),salida,a'. todos los cortes (exhaustivo),-16.6249,8,8,85,85,4.70588,0.0697674,0.0581395,robustez
+v2,mtld (minuta),entrada,b. otros cambios de la Junta,-10.6311,8,8,15,21,0,0.125,0.0625,robustez
+v2,mtld (minuta),salida,b. otros cambios de la Junta,-16.6249,8,8,15,21,0,0.0625,0.0625,robustez
+v2,mtld (minuta),entrada,b'. otros cambios de la Junta (solo fechas verificadas),-10.6311,8,8,11,17,0,0.166667,0.0833333,robustez
+v2,mtld (minuta),salida,b'. otros cambios de la Junta (solo fechas verificadas),-16.6249,8,8,11,17,0,0.0833333,0.0833333,robustez
+v2,mtld (minuta),entrada,c. cambios de formato,-10.6311,8,8,2,4,50,0.666667,0.666667,robustez
+v2,mtld (minuta),salida,c. cambios de formato,-16.6249,8,8,2,4,0,0.333333,0.333333,robustez
+v2,mtld (minuta),entrada,d. cortes dentro del periodo posterior,-10.6311,8,8,500,29,3.8,0.0638723,0.0399202,robustez
+v2,mtld (minuta),salida,d. cortes dentro del periodo posterior,-16.6249,8,8,500,29,0,0.00199601,0.00199601,robustez
+v2,mattr (minuta),entrada,a. fechas aleatorias,0.0256707,8,8,500,84,89.8,0.311377,0.103792,robustez
+v2,mattr (minuta),salida,a. fechas aleatorias,-0.0156059,8,8,500,84,32.2,0.550898,0.323353,robustez
+v2,mattr (minuta),entrada,a'. todos los cortes (exhaustivo),0.0256707,8,8,85,85,89.4118,0.290698,0.116279,robustez
+v2,mattr (minuta),salida,a'. todos los cortes (exhaustivo),-0.0156059,8,8,85,85,31.7647,0.55814,0.325581,robustez
+v2,mattr (minuta),entrada,b. otros cambios de la Junta,0.0256707,8,8,15,21,86.6667,0.25,0.1875,robustez
+v2,mattr (minuta),salida,b. otros cambios de la Junta,-0.0156059,8,8,15,21,13.3333,0.4375,0.1875,robustez
+v2,mattr (minuta),entrada,b'. otros cambios de la Junta (solo fechas verificadas),0.0256707,8,8,11,17,81.8182,0.333333,0.25,robustez
+v2,mattr (minuta),salida,b'. otros cambios de la Junta (solo fechas verificadas),-0.0156059,8,8,11,17,9.09091,0.416667,0.166667,robustez
+v2,mattr (minuta),entrada,c. cambios de formato,0.0256707,8,8,2,4,100,0.666667,0.333333,robustez
+v2,mattr (minuta),salida,c. cambios de formato,-0.0156059,8,8,2,4,100,1,1,robustez
+v2,mattr (minuta),entrada,d. cortes dentro del periodo posterior,0.0256707,8,8,500,29,100,0.0658683,0.00199601,robustez
+v2,mattr (minuta),salida,d. cortes dentro del periodo posterior,-0.0156059,8,8,500,29,16.2,0.307385,0.163673,robustez
+v2,ttr (segmento),entrada,a. fechas aleatorias,0.0223488,8,8,500,84,88.6,0.379242,0.115768,robustez
+v2,ttr (segmento),salida,a. fechas aleatorias,-0.0323259,8,8,500,84,14.8,0.239521,0.149701,robustez
+v2,ttr (segmento),entrada,a'. todos los cortes (exhaustivo),0.0223488,8,8,85,85,88.2353,0.372093,0.127907,robustez
+v2,ttr (segmento),salida,a'. todos los cortes (exhaustivo),-0.0323259,8,8,85,85,12.9412,0.22093,0.139535,robustez
+v2,ttr (segmento),entrada,b. otros cambios de la Junta,0.0223488,8,8,15,21,80,0.4375,0.25,robustez
+v2,ttr (segmento),salida,b. otros cambios de la Junta,-0.0323259,8,8,15,21,0,0.25,0.0625,robustez
+v2,ttr (segmento),entrada,b'. otros cambios de la Junta (solo fechas verificadas),0.0223488,8,8,11,17,81.8182,0.416667,0.25,robustez
+v2,ttr (segmento),salida,b'. otros cambios de la Junta (solo fechas verificadas),-0.0323259,8,8,11,17,0,0.25,0.0833333,robustez
+v2,ttr (segmento),entrada,c. cambios de formato,0.0223488,8,8,2,4,100,1,0.333333,robustez
+v2,ttr (segmento),salida,c. cambios de formato,-0.0323259,8,8,2,4,0,0.333333,0.333333,robustez
+v2,ttr (segmento),entrada,d. cortes dentro del periodo posterior,0.0223488,8,8,500,29,97.6,0.155689,0.0259481,robustez
+v2,ttr (segmento),salida,d. cortes dentro del periodo posterior,-0.0323259,8,8,500,29,6.4,0.0658683,0.0658683,robustez
+v1,mtld (minuta),entrada,a. fechas aleatorias,-10.6311,8,8,500,84,16.4,0.227545,0.165669,robustez
+v1,mtld (minuta),salida,a. fechas aleatorias,-19.0462,8,8,500,84,3.2,0.0499002,0.0339321,robustez
+v1,mtld (minuta),entrada,a'. todos los cortes (exhaustivo),-10.6311,8,8,85,85,12.9412,0.186047,0.139535,robustez
+v1,mtld (minuta),salida,a'. todos los cortes (exhaustivo),-19.0462,8,8,85,85,4.70588,0.0697674,0.0581395,robustez
+v1,mtld (minuta),entrada,b. otros cambios de la Junta,-10.6311,8,8,15,21,0,0.125,0.0625,robustez
+v1,mtld (minuta),salida,b. otros cambios de la Junta,-19.0462,8,8,15,21,0,0.0625,0.0625,robustez
+v1,mtld (minuta),entrada,b'. otros cambios de la Junta (solo fechas verificadas),-10.6311,8,8,11,17,0,0.166667,0.0833333,robustez
+v1,mtld (minuta),salida,b'. otros cambios de la Junta (solo fechas verificadas),-19.0462,8,8,11,17,0,0.0833333,0.0833333,robustez
+v1,mtld (minuta),entrada,c. cambios de formato,-10.6311,8,8,2,4,0,0.333333,0.333333,robustez
+v1,mtld (minuta),salida,c. cambios de formato,-19.0462,8,8,2,4,0,0.333333,0.333333,robustez
+v1,mtld (minuta),entrada,d. cortes dentro del periodo posterior,-10.6311,8,8,500,29,3.8,0.0638723,0.0399202,robustez
+v1,mtld (minuta),salida,d. cortes dentro del periodo posterior,-19.0462,8,8,500,29,0,0.00199601,0.00199601,robustez
+v1,mattr (minuta),entrada,a. fechas aleatorias,0.0256707,8,8,500,84,89.8,0.311377,0.103792,robustez
+v1,mattr (minuta),salida,a. fechas aleatorias,-0.0179577,8,8,500,84,32.2,0.508982,0.323353,robustez
+v1,mattr (minuta),entrada,a'. todos los cortes (exhaustivo),0.0256707,8,8,85,85,89.4118,0.290698,0.116279,robustez
+v1,mattr (minuta),salida,a'. todos los cortes (exhaustivo),-0.0179577,8,8,85,85,31.7647,0.511628,0.325581,robustez
+v1,mattr (minuta),entrada,b. otros cambios de la Junta,0.0256707,8,8,15,21,86.6667,0.25,0.1875,robustez
+v1,mattr (minuta),salida,b. otros cambios de la Junta,-0.0179577,8,8,15,21,13.3333,0.375,0.1875,robustez
+v1,mattr (minuta),entrada,b'. otros cambios de la Junta (solo fechas verificadas),0.0256707,8,8,11,17,81.8182,0.333333,0.25,robustez
+v1,mattr (minuta),salida,b'. otros cambios de la Junta (solo fechas verificadas),-0.0179577,8,8,11,17,9.09091,0.333333,0.166667,robustez
+v1,mattr (minuta),entrada,c. cambios de formato,0.0256707,8,8,2,4,100,0.666667,0.333333,robustez
+v1,mattr (minuta),salida,c. cambios de formato,-0.0179577,8,8,2,4,100,1,1,robustez
+v1,mattr (minuta),entrada,d. cortes dentro del periodo posterior,0.0256707,8,8,500,29,100,0.0658683,0.00199601,robustez
+v1,mattr (minuta),salida,d. cortes dentro del periodo posterior,-0.0179577,8,8,500,29,16.2,0.259481,0.163673,robustez
+v1,ttr (segmento),entrada,a. fechas aleatorias,0.0223488,8,8,500,84,88.6,0.379242,0.115768,robustez
+v1,ttr (segmento),salida,a. fechas aleatorias,-0.0377326,8,8,500,84,11.2,0.183633,0.113772,robustez
+v1,ttr (segmento),entrada,a'. todos los cortes (exhaustivo),0.0223488,8,8,85,85,88.2353,0.372093,0.127907,robustez
+v1,ttr (segmento),salida,a'. todos los cortes (exhaustivo),-0.0377326,8,8,85,85,8.23529,0.151163,0.0930233,robustez
+v1,ttr (segmento),entrada,b. otros cambios de la Junta,0.0223488,8,8,15,21,80,0.4375,0.25,robustez
+v1,ttr (segmento),salida,b. otros cambios de la Junta,-0.0377326,8,8,15,21,0,0.1875,0.0625,robustez
+v1,ttr (segmento),entrada,b'. otros cambios de la Junta (solo fechas verificadas),0.0223488,8,8,11,17,81.8182,0.416667,0.25,robustez
+v1,ttr (segmento),salida,b'. otros cambios de la Junta (solo fechas verificadas),-0.0377326,8,8,11,17,0,0.25,0.0833333,robustez
+v1,ttr (segmento),entrada,c. cambios de formato,0.0223488,8,8,2,4,100,1,0.333333,robustez
+v1,ttr (segmento),salida,c. cambios de formato,-0.0377326,8,8,2,4,0,0.333333,0.333333,robustez
+v1,ttr (segmento),entrada,d. cortes dentro del periodo posterior,0.0223488,8,8,500,29,97.6,0.155689,0.0259481,robustez
+v1,ttr (segmento),salida,d. cortes dentro del periodo posterior,-0.0377326,8,8,500,29,0,0.00199601,0.00199601,robustez

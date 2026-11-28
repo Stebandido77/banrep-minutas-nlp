@@ -1,0 +1,121 @@
+core_version,controls,role,metric,quantity,estimate,ci_low,ci_high,identified,n_minutes_pre,n_minutes_soto,n_minutes_post,rank_deficient
+v2,sin controles adicionales (principal),principal,mtld (minuta),cambio de nivel en la entrada (Soto − pre),7.65393,-2.08592,17.3938,True,59,24,39,False
+v2,sin controles adicionales (principal),principal,mtld (minuta),durante − después en la salida (Soto − post),21.07,12.4431,29.697,True,59,24,39,False
+v2,sin controles adicionales (principal),principal,mattr (minuta),cambio de nivel en la entrada (Soto − pre),0.0199038,0.000530337,0.0392773,True,61,26,39,False
+v2,sin controles adicionales (principal),principal,mattr (minuta),durante − después en la salida (Soto − post),0.0365345,0.0187913,0.0542777,True,61,26,39,False
+v2,sin controles adicionales (principal),principal,ttr (segmento),cambio de nivel en la entrada (Soto − pre),0.000798002,-0.0253179,0.0269139,True,61,26,39,False
+v2,sin controles adicionales (principal),principal,ttr (segmento),durante − después en la salida (Soto − post),0.04218,0.0144308,0.0699292,True,61,26,39,False
+v2,"pandemia (calendario, fin 2022-06-30)",robustez,mtld (minuta),cambio de nivel en la entrada (Soto − pre),8.67006,-1.59753,18.9377,True,59,24,39,False
+v2,"pandemia (calendario, fin 2022-06-30)",robustez,mtld (minuta),durante − después en la salida (Soto − post),19.4377,11.0146,27.8608,True,59,24,39,False
+v2,"pandemia (calendario, fin 2022-06-30)",robustez,mattr (minuta),cambio de nivel en la entrada (Soto − pre),0.0254051,0.00662322,0.044187,True,61,26,39,False
+v2,"pandemia (calendario, fin 2022-06-30)",robustez,mattr (minuta),durante − después en la salida (Soto − post),0.0280084,0.00908748,0.0469294,True,61,26,39,False
+v2,"pandemia (calendario, fin 2022-06-30)",robustez,ttr (segmento),cambio de nivel en la entrada (Soto − pre),0.00546325,-0.0207649,0.0316914,True,61,26,39,False
+v2,"pandemia (calendario, fin 2022-06-30)",robustez,ttr (segmento),durante − después en la salida (Soto − post),0.03394,0.00118191,0.0666981,True,61,26,39,False
+v2,inflación (mes previo),robustez,mtld (minuta),cambio de nivel en la entrada (Soto − pre),6.77669,-3.13414,16.6875,True,59,24,39,False
+v2,inflación (mes previo),robustez,mtld (minuta),durante − después en la salida (Soto − post),16.4685,6.8108,26.1262,True,59,24,39,False
+v2,inflación (mes previo),robustez,mattr (minuta),cambio de nivel en la entrada (Soto − pre),0.0178407,-0.00202666,0.037708,True,61,26,39,False
+v2,inflación (mes previo),robustez,mattr (minuta),durante − después en la salida (Soto − post),0.0264981,0.005132,0.0478642,True,61,26,39,False
+v2,inflación (mes previo),robustez,ttr (segmento),cambio de nivel en la entrada (Soto − pre),-0.000233052,-0.0266611,0.026195,True,61,26,39,False
+v2,inflación (mes previo),robustez,ttr (segmento),durante − después en la salida (Soto − post),0.037445,0.00388141,0.0710086,True,61,26,39,False
+v2,ministro de Hacienda (efectos fijos),robustez,mtld (minuta),cambio de nivel en la entrada (Soto − pre),,,,False,59,24,39,True
+v2,ministro de Hacienda (efectos fijos),robustez,mtld (minuta),durante − después en la salida (Soto − post),,,,False,59,24,39,True
+v2,ministro de Hacienda (efectos fijos),robustez,mattr (minuta),cambio de nivel en la entrada (Soto − pre),,,,False,61,26,39,True
+v2,ministro de Hacienda (efectos fijos),robustez,mattr (minuta),durante − después en la salida (Soto − post),,,,False,61,26,39,True
+v2,ministro de Hacienda (efectos fijos),robustez,ttr (segmento),cambio de nivel en la entrada (Soto − pre),,,,False,61,26,39,True
+v2,ministro de Hacienda (efectos fijos),robustez,ttr (segmento),durante − después en la salida (Soto − post),,,,False,61,26,39,True
+v2,"pandemia (calendario, fin 2020-12-31)",robustez,mtld (minuta),cambio de nivel en la entrada (Soto − pre),5.50666,-2.92488,13.9382,True,59,24,39,False
+v2,"pandemia (calendario, fin 2020-12-31)",robustez,mtld (minuta),durante − después en la salida (Soto − post),21.9197,13.7706,30.0687,True,59,24,39,False
+v2,"pandemia (calendario, fin 2020-12-31)",robustez,mattr (minuta),cambio de nivel en la entrada (Soto − pre),0.0190628,0.000916525,0.037209,True,61,26,39,False
+v2,"pandemia (calendario, fin 2020-12-31)",robustez,mattr (minuta),durante − después en la salida (Soto − post),0.0368543,0.0199757,0.053733,True,61,26,39,False
+v2,"pandemia (calendario, fin 2020-12-31)",robustez,ttr (segmento),cambio de nivel en la entrada (Soto − pre),-0.000962252,-0.0277961,0.0258716,True,61,26,39,False
+v2,"pandemia (calendario, fin 2020-12-31)",robustez,ttr (segmento),durante − después en la salida (Soto − post),0.0428265,0.0150061,0.0706468,True,61,26,39,False
+v2,"pandemia (calendario, fin 2021-12-31)",robustez,mtld (minuta),cambio de nivel en la entrada (Soto − pre),10.6137,-0.493622,21.721,True,59,24,39,False
+v2,"pandemia (calendario, fin 2021-12-31)",robustez,mtld (minuta),durante − después en la salida (Soto − post),14.2929,5.2436,23.3421,True,59,24,39,False
+v2,"pandemia (calendario, fin 2021-12-31)",robustez,mattr (minuta),cambio de nivel en la entrada (Soto − pre),0.0290613,0.0107433,0.0473793,True,61,26,39,False
+v2,"pandemia (calendario, fin 2021-12-31)",robustez,mattr (minuta),durante − después en la salida (Soto − post),0.016342,-0.00358257,0.0362666,True,61,26,39,False
+v2,"pandemia (calendario, fin 2021-12-31)",robustez,ttr (segmento),cambio de nivel en la entrada (Soto − pre),0.0114698,-0.0136568,0.0365964,True,61,26,39,False
+v2,"pandemia (calendario, fin 2021-12-31)",robustez,ttr (segmento),durante − después en la salida (Soto − post),0.0168539,-0.0172407,0.0509484,True,61,26,39,False
+v2,pandemia (proporción de términos en el núcleo),robustez,mtld (minuta),cambio de nivel en la entrada (Soto − pre),11.2245,1.19176,21.2573,True,59,24,39,False
+v2,pandemia (proporción de términos en el núcleo),robustez,mtld (minuta),durante − después en la salida (Soto − post),17.0226,6.19133,27.8539,True,59,24,39,False
+v2,pandemia (proporción de términos en el núcleo),robustez,mattr (minuta),cambio de nivel en la entrada (Soto − pre),0.0304714,0.0165054,0.0444374,True,61,26,39,False
+v2,pandemia (proporción de términos en el núcleo),robustez,mattr (minuta),durante − después en la salida (Soto − post),0.026523,0.00445178,0.0485941,True,61,26,39,False
+v2,pandemia (proporción de términos en el núcleo),robustez,ttr (segmento),cambio de nivel en la entrada (Soto − pre),0.00833648,-0.015621,0.0322939,True,61,26,39,False
+v2,pandemia (proporción de términos en el núcleo),robustez,ttr (segmento),durante − después en la salida (Soto − post),0.0342249,0.00590786,0.0625419,True,61,26,39,False
+v2,pandemia (calendario hasta 2022-06-30 + proporción de términos),robustez,mtld (minuta),cambio de nivel en la entrada (Soto − pre),10.6055,0.603269,20.6078,True,59,24,39,False
+v2,pandemia (calendario hasta 2022-06-30 + proporción de términos),robustez,mtld (minuta),durante − después en la salida (Soto − post),18.0644,7.91599,28.2127,True,59,24,39,False
+v2,pandemia (calendario hasta 2022-06-30 + proporción de términos),robustez,mattr (minuta),cambio de nivel en la entrada (Soto − pre),0.031015,0.0165143,0.0455157,True,61,26,39,False
+v2,pandemia (calendario hasta 2022-06-30 + proporción de términos),robustez,mattr (minuta),durante − después en la salida (Soto − post),0.0256058,0.0037952,0.0474164,True,61,26,39,False
+v2,pandemia (calendario hasta 2022-06-30 + proporción de términos),robustez,ttr (segmento),cambio de nivel en la entrada (Soto − pre),0.00879728,-0.0156937,0.0332883,True,61,26,39,False
+v2,pandemia (calendario hasta 2022-06-30 + proporción de términos),robustez,ttr (segmento),durante − después en la salida (Soto − post),0.0333148,0.00216823,0.0644614,True,61,26,39,False
+v2,pandemia + series macro (sin ministro),robustez,mtld (minuta),cambio de nivel en la entrada (Soto − pre),6.46989,-4.3063,17.2461,True,59,24,39,False
+v2,pandemia + series macro (sin ministro),robustez,mtld (minuta),durante − después en la salida (Soto − post),16.5988,7.53764,25.6599,True,59,24,39,False
+v2,pandemia + series macro (sin ministro),robustez,mattr (minuta),cambio de nivel en la entrada (Soto − pre),0.0225894,0.00257716,0.0426016,True,61,26,39,False
+v2,pandemia + series macro (sin ministro),robustez,mattr (minuta),durante − después en la salida (Soto − post),0.0242776,0.00352963,0.0450255,True,61,26,39,False
+v2,pandemia + series macro (sin ministro),robustez,ttr (segmento),cambio de nivel en la entrada (Soto − pre),0.00588309,-0.0223537,0.0341198,True,61,26,39,False
+v2,pandemia + series macro (sin ministro),robustez,ttr (segmento),durante − después en la salida (Soto − post),0.0343862,2.77311e-05,0.0687447,True,61,26,39,False
+v2,todos los controles,robustez,mtld (minuta),cambio de nivel en la entrada (Soto − pre),,,,False,59,24,39,True
+v2,todos los controles,robustez,mtld (minuta),durante − después en la salida (Soto − post),,,,False,59,24,39,True
+v2,todos los controles,robustez,mattr (minuta),cambio de nivel en la entrada (Soto − pre),,,,False,61,26,39,True
+v2,todos los controles,robustez,mattr (minuta),durante − después en la salida (Soto − post),,,,False,61,26,39,True
+v2,todos los controles,robustez,ttr (segmento),cambio de nivel en la entrada (Soto − pre),,,,False,61,26,39,True
+v2,todos los controles,robustez,ttr (segmento),durante − después en la salida (Soto − post),,,,False,61,26,39,True
+v1,sin controles adicionales (principal),robustez,mtld (minuta),cambio de nivel en la entrada (Soto − pre),7.81461,-1.88155,17.5108,True,59,24,39,False
+v1,sin controles adicionales (principal),robustez,mtld (minuta),durante − después en la salida (Soto − post),22.9767,14.1429,31.8105,True,59,24,39,False
+v1,sin controles adicionales (principal),robustez,mattr (minuta),cambio de nivel en la entrada (Soto − pre),0.019972,0.000572603,0.0393714,True,61,26,39,False
+v1,sin controles adicionales (principal),robustez,mattr (minuta),durante − después en la salida (Soto − post),0.0370134,0.0191169,0.0549099,True,61,26,39,False
+v1,sin controles adicionales (principal),robustez,ttr (segmento),cambio de nivel en la entrada (Soto − pre),0.000948363,-0.0251695,0.0270662,True,61,26,39,False
+v1,sin controles adicionales (principal),robustez,ttr (segmento),durante − después en la salida (Soto − post),0.046657,0.0245709,0.068743,True,61,26,39,False
+v1,"pandemia (calendario, fin 2022-06-30)",robustez,mtld (minuta),cambio de nivel en la entrada (Soto − pre),8.91486,-1.32667,19.1564,True,59,24,39,False
+v1,"pandemia (calendario, fin 2022-06-30)",robustez,mtld (minuta),durante − después en la salida (Soto − post),21.2113,12.458,29.9645,True,59,24,39,False
+v1,"pandemia (calendario, fin 2022-06-30)",robustez,mattr (minuta),cambio de nivel en la entrada (Soto − pre),0.0255478,0.00674163,0.0443539,True,61,26,39,False
+v1,"pandemia (calendario, fin 2022-06-30)",robustez,mattr (minuta),durante − después en la salida (Soto − post),0.0283924,0.00937207,0.0474128,True,61,26,39,False
+v1,"pandemia (calendario, fin 2022-06-30)",robustez,ttr (segmento),cambio de nivel en la entrada (Soto − pre),0.00579086,-0.02046,0.0320417,True,61,26,39,False
+v1,"pandemia (calendario, fin 2022-06-30)",robustez,ttr (segmento),durante − después en la salida (Soto − post),0.0381108,0.0104429,0.0657788,True,61,26,39,False
+v1,inflación (mes previo),robustez,mtld (minuta),cambio de nivel en la entrada (Soto − pre),6.8939,-2.96427,16.7521,True,59,24,39,False
+v1,inflación (mes previo),robustez,mtld (minuta),durante − después en la salida (Soto − post),18.1812,8.23524,28.1271,True,59,24,39,False
+v1,inflación (mes previo),robustez,mattr (minuta),cambio de nivel en la entrada (Soto − pre),0.0178525,-0.00204798,0.0377529,True,61,26,39,False
+v1,inflación (mes previo),robustez,mattr (minuta),durante − después en la salida (Soto − post),0.0267757,0.00538757,0.0481639,True,61,26,39,False
+v1,inflación (mes previo),robustez,ttr (segmento),cambio de nivel en la entrada (Soto − pre),-0.000186584,-0.0266129,0.0262397,True,61,26,39,False
+v1,inflación (mes previo),robustez,ttr (segmento),durante − después en la salida (Soto − post),0.0414612,0.0128795,0.070043,True,61,26,39,False
+v1,ministro de Hacienda (efectos fijos),robustez,mtld (minuta),cambio de nivel en la entrada (Soto − pre),,,,False,59,24,39,True
+v1,ministro de Hacienda (efectos fijos),robustez,mtld (minuta),durante − después en la salida (Soto − post),,,,False,59,24,39,True
+v1,ministro de Hacienda (efectos fijos),robustez,mattr (minuta),cambio de nivel en la entrada (Soto − pre),,,,False,61,26,39,True
+v1,ministro de Hacienda (efectos fijos),robustez,mattr (minuta),durante − después en la salida (Soto − post),,,,False,61,26,39,True
+v1,ministro de Hacienda (efectos fijos),robustez,ttr (segmento),cambio de nivel en la entrada (Soto − pre),,,,False,61,26,39,True
+v1,ministro de Hacienda (efectos fijos),robustez,ttr (segmento),durante − después en la salida (Soto − post),,,,False,61,26,39,True
+v1,"pandemia (calendario, fin 2020-12-31)",robustez,mtld (minuta),cambio de nivel en la entrada (Soto − pre),6.02595,-2.46497,14.5169,True,59,24,39,False
+v1,"pandemia (calendario, fin 2020-12-31)",robustez,mtld (minuta),durante − después en la salida (Soto − post),23.67,15.256,32.084,True,59,24,39,False
+v1,"pandemia (calendario, fin 2020-12-31)",robustez,mattr (minuta),cambio de nivel en la entrada (Soto − pre),0.0191464,0.000971434,0.0373214,True,61,26,39,False
+v1,"pandemia (calendario, fin 2020-12-31)",robustez,mattr (minuta),durante − después en la salida (Soto − post),0.0373178,0.0202566,0.054379,True,61,26,39,False
+v1,"pandemia (calendario, fin 2020-12-31)",robustez,ttr (segmento),cambio de nivel en la entrada (Soto − pre),-0.00115144,-0.0281971,0.0258942,True,61,26,39,False
+v1,"pandemia (calendario, fin 2020-12-31)",robustez,ttr (segmento),durante − después en la salida (Soto − post),0.0474125,0.0252871,0.0695378,True,61,26,39,False
+v1,"pandemia (calendario, fin 2021-12-31)",robustez,mtld (minuta),cambio de nivel en la entrada (Soto − pre),10.8707,-0.194772,21.9363,True,59,24,39,False
+v1,"pandemia (calendario, fin 2021-12-31)",robustez,mtld (minuta),durante − después en la salida (Soto − post),15.9851,6.57352,25.3966,True,59,24,39,False
+v1,"pandemia (calendario, fin 2021-12-31)",robustez,mattr (minuta),cambio de nivel en la entrada (Soto − pre),0.0291878,0.0108533,0.0475222,True,61,26,39,False
+v1,"pandemia (calendario, fin 2021-12-31)",robustez,mattr (minuta),durante − después en la salida (Soto − post),0.0167269,-0.00332857,0.0367824,True,61,26,39,False
+v1,"pandemia (calendario, fin 2021-12-31)",robustez,ttr (segmento),cambio de nivel en la entrada (Soto − pre),0.0117737,-0.0134053,0.0369528,True,61,26,39,False
+v1,"pandemia (calendario, fin 2021-12-31)",robustez,ttr (segmento),durante − después en la salida (Soto − post),0.0209783,-0.00775484,0.0497114,True,61,26,39,False
+v1,pandemia (proporción de términos en el núcleo),robustez,mtld (minuta),cambio de nivel en la entrada (Soto − pre),11.3618,1.38025,21.3434,True,59,24,39,False
+v1,pandemia (proporción de términos en el núcleo),robustez,mtld (minuta),durante − después en la salida (Soto − post),18.695,7.91016,29.4798,True,59,24,39,False
+v1,pandemia (proporción de términos en el núcleo),robustez,mattr (minuta),cambio de nivel en la entrada (Soto − pre),0.0304298,0.0163614,0.0444981,True,61,26,39,False
+v1,pandemia (proporción de términos en el núcleo),robustez,mattr (minuta),durante − después en la salida (Soto − post),0.0266025,0.00424688,0.0489581,True,61,26,39,False
+v1,pandemia (proporción de términos en el núcleo),robustez,ttr (segmento),cambio de nivel en la entrada (Soto − pre),0.00826253,-0.0157045,0.0322296,True,61,26,39,False
+v1,pandemia (proporción de términos en el núcleo),robustez,ttr (segmento),durante − después en la salida (Soto − post),0.0384328,0.0147938,0.0620718,True,61,26,39,False
+v1,pandemia (calendario hasta 2022-06-30 + proporción de términos),robustez,mtld (minuta),cambio de nivel en la entrada (Soto − pre),10.8302,0.840887,20.8194,True,59,24,39,False
+v1,pandemia (calendario hasta 2022-06-30 + proporción de términos),robustez,mtld (minuta),durante − después en la salida (Soto − post),19.5816,9.46459,29.6987,True,59,24,39,False
+v1,pandemia (calendario hasta 2022-06-30 + proporción de términos),robustez,mattr (minuta),cambio de nivel en la entrada (Soto − pre),0.0311066,0.0164987,0.0457146,True,61,26,39,False
+v1,pandemia (calendario hasta 2022-06-30 + proporción de términos),robustez,mattr (minuta),durante − después en la salida (Soto − post),0.0254724,0.00336719,0.0475775,True,61,26,39,False
+v1,pandemia (calendario hasta 2022-06-30 + proporción de términos),robustez,ttr (segmento),cambio de nivel en la entrada (Soto − pre),0.0089708,-0.0155347,0.0334763,True,61,26,39,False
+v1,pandemia (calendario hasta 2022-06-30 + proporción de términos),robustez,ttr (segmento),durante − después en la salida (Soto − post),0.0370528,0.0102709,0.0638347,True,61,26,39,False
+v1,pandemia + series macro (sin ministro),robustez,mtld (minuta),cambio de nivel en la entrada (Soto − pre),6.62923,-4.09675,17.3552,True,59,24,39,False
+v1,pandemia + series macro (sin ministro),robustez,mtld (minuta),durante − después en la salida (Soto − post),18.2947,8.91687,27.6725,True,59,24,39,False
+v1,pandemia + series macro (sin ministro),robustez,mattr (minuta),cambio de nivel en la entrada (Soto − pre),0.0226154,0.00258099,0.0426499,True,61,26,39,False
+v1,pandemia + series macro (sin ministro),robustez,mattr (minuta),durante − después en la salida (Soto − post),0.0245432,0.00374238,0.045344,True,61,26,39,False
+v1,pandemia + series macro (sin ministro),robustez,ttr (segmento),cambio de nivel en la entrada (Soto − pre),0.00601418,-0.0222777,0.0343061,True,61,26,39,False
+v1,pandemia + series macro (sin ministro),robustez,ttr (segmento),durante − después en la salida (Soto − post),0.0383468,0.00900554,0.067688,True,61,26,39,False
+v1,todos los controles,robustez,mtld (minuta),cambio de nivel en la entrada (Soto − pre),,,,False,59,24,39,True
+v1,todos los controles,robustez,mtld (minuta),durante − después en la salida (Soto − post),,,,False,59,24,39,True
+v1,todos los controles,robustez,mattr (minuta),cambio de nivel en la entrada (Soto − pre),,,,False,61,26,39,True
+v1,todos los controles,robustez,mattr (minuta),durante − después en la salida (Soto − post),,,,False,61,26,39,True
+v1,todos los controles,robustez,ttr (segmento),cambio de nivel en la entrada (Soto − pre),,,,False,61,26,39,True
+v1,todos los controles,robustez,ttr (segmento),durante − después en la salida (Soto − post),,,,False,61,26,39,True

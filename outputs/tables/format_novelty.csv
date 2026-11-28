@@ -1,0 +1,31 @@
+core_version,metric,format_regime,first_minutes,n_rest,estimate_first_minus_rest,note,role
+v2,mtld (minuta),elements_2021,3,39,19.5586,,exploratorio
+v2,mtld (minuta),long_2012,3,16,3.7806,corpus empieza en 2012: no son las primeras del formato,exploratorio
+v2,mtld (minuta),mixed_2020,3,4,10.3596,,exploratorio
+v2,mtld (minuta),short_2019,3,8,-8.63157,,exploratorio
+v2,mtld (minuta),standard_2014,3,45,2.70337,,exploratorio
+v2,mattr (minuta),elements_2021,3,39,0.034479,,exploratorio
+v2,mattr (minuta),long_2012,3,16,0.00880015,corpus empieza en 2012: no son las primeras del formato,exploratorio
+v2,mattr (minuta),mixed_2020,3,4,0.0237151,,exploratorio
+v2,mattr (minuta),short_2019,3,8,-0.0246868,,exploratorio
+v2,mattr (minuta),standard_2014,3,45,0.0020406,,exploratorio
+v2,ttr (segmento),elements_2021,3,39,0.0408013,,exploratorio
+v2,ttr (segmento),long_2012,3,16,0.00855809,corpus empieza en 2012: no son las primeras del formato,exploratorio
+v2,ttr (segmento),mixed_2020,3,4,0.0125126,,exploratorio
+v2,ttr (segmento),short_2019,3,8,-0.0295627,,exploratorio
+v2,ttr (segmento),standard_2014,3,45,-0.000722855,,exploratorio
+v1,mtld (minuta),elements_2021,3,39,21.7114,,exploratorio
+v1,mtld (minuta),long_2012,3,16,3.7806,corpus empieza en 2012: no son las primeras del formato,exploratorio
+v1,mtld (minuta),mixed_2020,3,4,7.79896,,exploratorio
+v1,mtld (minuta),short_2019,3,8,-8.63157,,exploratorio
+v1,mtld (minuta),standard_2014,3,45,2.70337,,exploratorio
+v1,mattr (minuta),elements_2021,3,39,0.0360915,,exploratorio
+v1,mattr (minuta),long_2012,3,16,0.00880015,corpus empieza en 2012: no son las primeras del formato,exploratorio
+v1,mattr (minuta),mixed_2020,3,4,0.0245247,,exploratorio
+v1,mattr (minuta),short_2019,3,8,-0.0246868,,exploratorio
+v1,mattr (minuta),standard_2014,3,45,0.0020406,,exploratorio
+v1,ttr (segmento),elements_2021,3,39,0.0456463,,exploratorio
+v1,ttr (segmento),long_2012,3,16,0.00855809,corpus empieza en 2012: no son las primeras del formato,exploratorio
+v1,ttr (segmento),mixed_2020,3,4,0.0239242,,exploratorio
+v1,ttr (segmento),short_2019,3,8,-0.0295627,,exploratorio
+v1,ttr (segmento),standard_2014,3,45,-0.000722855,,exploratorio

@@ -1,0 +1,11 @@
+core_version,analysis_regime,elements_2021,long_2012,mixed_2020,short_2019,standard_2014,total,soto_period,pandemic_window
+v2,pre,0,19,0,0,42,61,antes,no
+v2,focal,3,0,7,11,6,27,soto,en parte
+v2,transition,1,0,0,0,1,2,,
+v2,post,39,0,0,0,0,39,después,en parte
+v2,total,43,19,7,11,49,129,,
+v1,pre,0,19,0,0,42,61,antes,no
+v1,focal,3,0,7,11,6,27,soto,en parte
+v1,transition,1,0,0,0,1,2,,
+v1,post,39,0,0,0,0,39,después,en parte
+v1,total,43,19,7,11,49,129,,

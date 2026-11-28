@@ -1,0 +1,49 @@
+core_version,metric,break,contrast,estimate,ci_low,ci_high,role
+v2,mtld (minuta),entrada,inmediato (k=0..2) − previo (k=-3..-1),-4.74458,-17.2047,7.71555,robustez
+v2,mtld (minuta),entrada,tardío (k=5..7) − previo (k=-3..-1),-2.71033,-15.3377,9.91704,robustez
+v2,mtld (minuta),entrada,tardío (k=5..7) − inmediato (k=0..2),2.03425,-10.6928,14.7613,robustez
+v2,mtld (minuta),entrada,previo lejano (k=-7..-4) − previo (k=-3..-1),-10.5148,-22.147,1.1175,robustez
+v2,mtld (minuta),salida,inmediato (k=0..2) − previo (k=-3..-1),-10.7749,-23.9945,2.44473,robustez
+v2,mtld (minuta),salida,tardío (k=5..7) − previo (k=-3..-1),-12.5184,-25.7723,0.735572,robustez
+v2,mtld (minuta),salida,tardío (k=5..7) − inmediato (k=0..2),-1.74349,-14.9779,11.4909,robustez
+v2,mtld (minuta),salida,previo lejano (k=-7..-4) − previo (k=-3..-1),-14.4143,-34.9182,6.08956,robustez
+v2,mattr (minuta),entrada,inmediato (k=0..2) − previo (k=-3..-1),0.0225221,-0.0110288,0.056073,robustez
+v2,mattr (minuta),entrada,tardío (k=5..7) − previo (k=-3..-1),0.000677756,-0.0333014,0.0346569,robustez
+v2,mattr (minuta),entrada,tardío (k=5..7) − inmediato (k=0..2),-0.0218444,-0.0560552,0.0123664,robustez
+v2,mattr (minuta),entrada,previo lejano (k=-7..-4) − previo (k=-3..-1),-0.00408929,-0.0354232,0.0272446,robustez
+v2,mattr (minuta),salida,inmediato (k=0..2) − previo (k=-3..-1),-0.0175097,-0.0538573,0.0188379,robustez
+v2,mattr (minuta),salida,tardío (k=5..7) − previo (k=-3..-1),-0.0188852,-0.0553085,0.0175382,robustez
+v2,mattr (minuta),salida,tardío (k=5..7) − inmediato (k=0..2),-0.00137547,-0.0377556,0.0350047,robustez
+v2,mattr (minuta),salida,previo lejano (k=-7..-4) − previo (k=-3..-1),-0.0282683,-0.0751377,0.0186011,robustez
+v2,ttr (segmento),entrada,inmediato (k=0..2) − previo (k=-3..-1),0.0249788,-0.0120764,0.062034,robustez
+v2,ttr (segmento),entrada,tardío (k=5..7) − previo (k=-3..-1),-0.0207251,-0.0582533,0.0168031,robustez
+v2,ttr (segmento),entrada,tardío (k=5..7) − inmediato (k=0..2),-0.0457039,-0.0834878,-0.00791992,robustez
+v2,ttr (segmento),entrada,previo lejano (k=-7..-4) − previo (k=-3..-1),0.00839592,-0.0262107,0.0430026,robustez
+v2,ttr (segmento),salida,inmediato (k=0..2) − previo (k=-3..-1),-0.0213181,-0.0618671,0.0192309,robustez
+v2,ttr (segmento),salida,tardío (k=5..7) − previo (k=-3..-1),-0.0197502,-0.0603837,0.0208833,robustez
+v2,ttr (segmento),salida,tardío (k=5..7) − inmediato (k=0..2),0.00156785,-0.0390175,0.0421532,robustez
+v2,ttr (segmento),salida,previo lejano (k=-7..-4) − previo (k=-3..-1),-0.0411216,-0.0934087,0.0111655,robustez
+v1,mtld (minuta),entrada,inmediato (k=0..2) − previo (k=-3..-1),-4.79411,-17.4987,7.91043,robustez
+v1,mtld (minuta),entrada,tardío (k=5..7) − previo (k=-3..-1),-2.5943,-15.4683,10.2797,robustez
+v1,mtld (minuta),entrada,tardío (k=5..7) − inmediato (k=0..2),2.19981,-10.7739,15.1735,robustez
+v1,mtld (minuta),entrada,previo lejano (k=-7..-4) − previo (k=-3..-1),-10.5246,-22.3854,1.33621,robustez
+v1,mtld (minuta),salida,inmediato (k=0..2) − previo (k=-3..-1),-12.3005,-25.5458,0.944834,robustez
+v1,mtld (minuta),salida,tardío (k=5..7) − previo (k=-3..-1),-14.483,-27.7757,-1.19032,robustez
+v1,mtld (minuta),salida,tardío (k=5..7) − inmediato (k=0..2),-2.18255,-15.4472,11.0821,robustez
+v1,mtld (minuta),salida,previo lejano (k=-7..-4) − previo (k=-3..-1),-16.2869,-36.8278,4.25401,robustez
+v1,mattr (minuta),entrada,inmediato (k=0..2) − previo (k=-3..-1),0.0224789,-0.0111982,0.056156,robustez
+v1,mattr (minuta),entrada,tardío (k=5..7) − previo (k=-3..-1),0.000795788,-0.0333088,0.0349003,robustez
+v1,mattr (minuta),entrada,tardío (k=5..7) − inmediato (k=0..2),-0.0216831,-0.0560168,0.0126506,robustez
+v1,mattr (minuta),entrada,previo lejano (k=-7..-4) − previo (k=-3..-1),-0.00409786,-0.0355501,0.0273544,robustez
+v1,mattr (minuta),salida,inmediato (k=0..2) − previo (k=-3..-1),-0.0155201,-0.051938,0.0208978,robustez
+v1,mattr (minuta),salida,tardío (k=5..7) − previo (k=-3..-1),-0.0194674,-0.0559899,0.0170552,robustez
+v1,mattr (minuta),salida,tardío (k=5..7) − inmediato (k=0..2),-0.00394728,-0.040408,0.0325134,robustez
+v1,mattr (minuta),salida,previo lejano (k=-7..-4) − previo (k=-3..-1),-0.0290114,-0.0759742,0.0179515,robustez
+v1,ttr (segmento),entrada,inmediato (k=0..2) − previo (k=-3..-1),0.0248043,-0.0125851,0.0621936,robustez
+v1,ttr (segmento),entrada,tardío (k=5..7) − previo (k=-3..-1),-0.0203201,-0.0581841,0.0175438,robustez
+v1,ttr (segmento),entrada,tardío (k=5..7) − inmediato (k=0..2),-0.0451244,-0.0832428,-0.00700606,robustez
+v1,ttr (segmento),entrada,previo lejano (k=-7..-4) − previo (k=-3..-1),0.00836134,-0.0265579,0.0432806,robustez
+v1,ttr (segmento),salida,inmediato (k=0..2) − previo (k=-3..-1),-0.024403,-0.0651095,0.0163035,robustez
+v1,ttr (segmento),salida,tardío (k=5..7) − previo (k=-3..-1),-0.0254151,-0.0662386,0.0154084,robustez
+v1,ttr (segmento),salida,tardío (k=5..7) − inmediato (k=0..2),-0.00101211,-0.0417664,0.0397422,robustez
+v1,ttr (segmento),salida,previo lejano (k=-7..-4) − previo (k=-3..-1),-0.0509589,-0.103452,0.00153434,robustez
