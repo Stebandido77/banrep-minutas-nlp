@@ -1,0 +1,66 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "banrep-minutas-nlp"
+version = "0.1.0"
+description = "NLP analysis of Banco de la República (Colombia) board minutes: lexical diversity and language precision over time."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"  # PyTorch wheels (nlp extra); one environment, D41
+license = { text = "MIT" }
+authors = [{ name = "Esteban Labastidas" }]
+keywords = ["central bank", "monetary policy", "Colombia", "nlp", "lexical diversity"]
+dependencies = [
+  "requests>=2.32",
+  "beautifulsoup4>=4.12",
+  "lxml>=5.0",
+  "pandas>=2.2",
+  "pyarrow>=16.0",
+  "numpy>=1.26",
+  "scipy>=1.13",
+  "statsmodels>=0.14",
+  "scikit-learn>=1.5",
+  "matplotlib>=3.9",
+  "pyyaml>=6.0",
+  "typer>=0.12",
+  "tqdm>=4.66",
+]
+
+[project.urls]
+Repository = "https://github.com/Stebandido77/banrep-minutas-nlp"
+
+[project.optional-dependencies]
+nlp = [
+  "spacy>=3.7",
+  "sentence-transformers>=3.0",
+  "bertopic>=0.16",
+]
+notebook = [
+  "jupyter>=1.0",
+  "ipykernel>=6.29",
+]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.6",
+  "mypy>=1.10",
+  "types-requests",
+  "types-PyYAML",
+]
+
+[project.scripts]
+banrep-minutas = "banrep_minutas.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/banrep_minutas"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.pytest_tmp/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Data: raw and intermediate are not redistributed
+data/raw/*
+data/interim/*
+data/processed/*
+data/external/*
+!data/external/README.md
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+# Derived metrics are published
+!data/processed/metrics_by_minute.csv
+!data/processed/metrics_length_correlations.csv
+!data/processed/metrics_columns.csv
+!data/processed/metrics_report.md
+!data/processed/technical_lexicon_sensitivity.csv
+!data/processed/segments_core.csv
+!data/processed/paragraph_metrics.csv
+!data/processed/segment_contrasts.csv
+!data/processed/term_counts_core.csv
+!data/processed/pandemic_by_minute.csv
+!data/processed/segments_core_no_pandemic.csv
+!data/processed/text_stats_by_minute.csv
+!data/processed/vocab_growth_core.csv
+!data/processed/vocab_fixed_n_core.csv
+!data/processed/mtld_word_removal_core.csv
+!data/processed/sentence_lengths_core.csv
+!data/processed/ngram_counts_core.csv
+!data/processed/positions_by_minute.csv
+!data/processed/function_words_by_minute.csv
+!data/processed/vote_counts_by_minute.csv
+!data/processed/paragraph_umap_core.csv
+!data/processed/topics_core.csv
+!data/processed/topic_shares_by_minute.csv
+!data/processed/pos_by_minute.csv
+!data/processed/core_v2_by_minute.csv
+!data/processed/segments_core_v2.csv
+!data/processed/core_v1/
+data/processed/core_v1/*
+!data/processed/core_v1/metrics_by_minute.csv
+!data/processed/core_v1/segments_core.csv
+!data/processed/core_v1/function_words_by_minute.csv
+!data/processed/core_v1/pandemic_by_minute.csv
+
+# Outputs (result tables are versioned, D25; figures are regenerated)
+outputs/*
+!outputs/tables/
+!outputs/figures/
+outputs/figures/*
+!outputs/figures/.gitkeep
+
+# Manual review with the full text of 10 minutes: local only (D33)
+docs/revision_nucleos.md
+
+# Models and caches
+.cache/
+*.pkl
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+.env

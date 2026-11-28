@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Si usas este código o sus métricas derivadas, cítalo así."
+title: "banrep-minutas-nlp: variedad léxica de las minutas de la Junta Directiva del Banco de la República, 2012-2026"
+abstract: >-
+  Pipeline reproducible que recupera las minutas de la Junta Directiva del Banco de la
+  República (Colombia) desde el Internet Archive, las procesa y mide su variedad léxica
+  (MATTR, MTLD, TTR por bloques), con figuras descriptivas alrededor del periodo
+  2018-2021. Análisis personal; no representa a ningún empleador.
+type: software
+authors:
+  - given-names: Esteban
+    family-names: Labastidas
+    alias: Stebandido77
+repository-code: "https://github.com/Stebandido77/banrep-minutas-nlp"
+license: MIT
+version: 0.1.0
+keywords:
+  - banco central
+  - política monetaria
+  - Colombia
+  - procesamiento de lenguaje natural
+  - diversidad léxica
+  - MTLD

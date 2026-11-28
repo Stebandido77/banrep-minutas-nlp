@@ -1,0 +1,495 @@
+# Single source of truth for parameters and board dates.
+random_seed: 42
+
+# Comparable core (D21, D38, D39): v2 = v1 + context sentences that report the decision or
+# the vote. `banrep-minutas rebuild` also recomputes v1 (robustness) in data/processed/core_v1/.
+core:
+  version: v2
+  principal: v2
+
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  figures: outputs/figures
+
+source:
+  base_url: https://www.banrep.gov.co
+  listing_path: /es/minutas        # paged with ?page=N (page 0 = most recent, 12 entries per page)
+  first_year: 2007
+  user_agent: "banrep-minutas-nlp (research; github.com/Stebandido77/banrep-minutas-nlp)"
+  min_delay_seconds: 1.0
+  timeout_seconds: 30
+  max_retries: 3
+  backoff_seconds: 2.0            # retry wait = backoff_seconds * 2**attempt
+  max_listing_pages: 60           # safety cap; the listing had 20 pages in 2026
+  min_body_chars: 400             # below this, a minute page is treated as a PDF wrapper
+
+# Internet Archive fallback for banrep.gov.co (docs/decisiones.md D16). Only archive.org is contacted.
+wayback:
+  cdx_url: https://web.archive.org/cdx/search/cdx
+  snapshot_base: https://web.archive.org/web   # raw capture = {snapshot_base}/{timestamp}id_/{original}
+  prefixes:                       # one CDX query per prefix (matchType=prefix)
+    - banrep.gov.co/es/minuta
+    - banrep.gov.co/es/noticias/minuta
+    - banrep.gov.co/es/noticias/junta-directiva/
+  index_file: wayback_index.json  # under paths.raw
+  report_file: wayback_report.json
+  rejected_dir: rejected          # under paths.raw: rejected HTML captures + manifest.jsonl (D20)
+  min_delay_seconds: 1.5          # >= 1.0 enforced
+  timeout_seconds: 120
+  max_retries: 3                  # only for network errors and HTTP 500/502/504; 429/503 stop the run
+  backoff_seconds: 5.0
+  max_candidates_per_url: 6       # captures tried per minute URL, oldest first
+  first_year: 2012                # summary range; 2007-2011 is a documented gap (docs/fuentes.md)
+  provenance_risk_days: 365       # `audit`: copy archived this long after the reference date (D17)
+
+acquisition:
+  official_enabled: true
+  local_listing_folders: []       # folders of saved institutional listing HTML
+  bulk_archives: []               # authorized ZIP exports with index.jsonl metadata
+  repositories: []                # add only after verifying automated access and robots.txt
+
+# Board composition events since 2007 (codirectores, gerente general, ministro de Hacienda).
+# Compiled from press, decrees and Wikipedia on 2026-11-05; banrep.gov.co could not be
+# consulted (bot manager, docs/decisiones.md D10). Month-level dates use the 1st.
+# Verify against attendance lists in Phase 2 and flip `verified` to true.
+board_events:
+  - {member: "Alberto Carrasquilla", kind: exit, date: 2007-03-07, role: minhacienda, confidence: medium,
+     note: "Replaced by Zuluaga; Decree 639/2007 effective 8 Mar, press reports an earlier swearing-in (~7 Feb)",
+     source: "https://en.wikipedia.org/wiki/Ministry_of_Finance_and_Public_Credit",
+     verified: false}
+  - {member: "Óscar Iván Zuluaga", kind: entry, date: 2007-03-07, role: minhacienda, confidence: medium,
+     note: "Replaces Carrasquilla; Decree 639/2007",
+     source: "https://www.dmsjuridica.com/buscador_20179478954/legislacion/decretos/2023/07/28/decreto-639-de-2007/?pdf=39899",
+     verified: false}
+  - {member: "Juan Mario Laserna", kind: exit, date: 2009-03-01, role: codirector, confidence: medium,
+     note: "Resigned to run for the Senate; replaced by Vallejo (Decree 611/2009). Month-level date",
+     source: "https://www.dmsjuridica.com/buscador_20179478954/legislacion/decretos/2023/07/28/decreto-611-de-2009/?pdf=41669",
+     verified: false}
+  - {member: "Leonardo Villar", kind: exit, date: 2009-03-01, role: codirector, confidence: medium,
+     note: "12-year limit (1997-2009); replaced by Zárate (Decree 611/2009). Month-level date",
+     source: "https://www.dmsjuridica.com/buscador_20179478954/legislacion/decretos/?p=41669",
+     verified: false}
+  - {member: "Juan Pablo Zárate", kind: entry, date: 2009-03-01, role: codirector, confidence: medium,
+     note: "Replaces Villar; March 2009, exact day unknown",
+     source: "https://www.dmsjuridica.com/buscador_20179478954/legislacion/decretos/?p=41669",
+     verified: false}
+  - {member: "César Vallejo", kind: entry, date: 2009-03-01, role: codirector, confidence: medium,
+     note: "Replaces Laserna (Decree 611/2009); exact day unknown",
+     source: "https://www.dmsjuridica.com/buscador_20179478954/legislacion/decretos/2023/07/28/decreto-611-de-2009/?pdf=41669",
+     verified: false}
+  - {member: "Óscar Iván Zuluaga", kind: exit, date: 2010-08-07, role: minhacienda, confidence: high,
+     note: "End of Uribe government",
+     source: "https://en.wikipedia.org/wiki/Ministry_of_Finance_and_Public_Credit",
+     verified: false}
+  - {member: "Juan Carlos Echeverry", kind: entry, date: 2010-08-07, role: minhacienda, confidence: high,
+     note: "Santos government starts",
+     source: "https://en.wikipedia.org/wiki/Ministry_of_Finance_and_Public_Credit",
+     verified: false}
+  - {member: "Juan Carlos Echeverry", kind: exit, date: 2012-09-03, role: minhacienda, confidence: high,
+     note: "Replaced by Cárdenas (announced 2012-08-23)",
+     source: "https://cooperativa.cl/noticias/mundo/colombia/juan-manuel-santos/presidente-santos-anuncio-el-relevo-del-ministro-de-hacie/2012-08-23/232107.html",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=decreto; source_date=2012-09-03; Decreto 1847 de 2012 (text via dmsjuridica) (2012-09-03 (D.O. 48.542)): https://www.dmsjuridica.com/buscador_20179478954/legislacion/decretos/2023/08/03/decreto-1847-de-2012/?pdf=44903. Resignation accepted effective on decree date. Replacement announced 2012-08-23 (anuncio)."}
+  - {member: "Mauricio Cárdenas", kind: entry, date: 2012-09-03, role: minhacienda, confidence: high,
+     note: "Decree 1847/2012",
+     source: "https://www.ambitojuridico.com/sites/default/files/BancoMedios/Archivos/d-1847-12.doc",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=decreto; source_date=2012-09-03; Decreto 1847 de 2012 (text via dmsjuridica) (2012-09-03 (D.O. 48.542)): https://www.dmsjuridica.com/buscador_20179478954/legislacion/decretos/2023/08/03/decreto-1847-de-2012/?pdf=44903. Appointment effective on decree date (3 Sep 2012, a Monday). Posesión same week per a Presidencia communiqué seen only in search results (ambitojuridico, 403 on fetch)."}
+  - {member: "Juan José Echavarría", kind: exit, date: 2013-03-14, role: codirector, confidence: medium,
+     note: "Term ended; replaced by Meisel (Decree 0325/2013). Date = successor swearing-in",
+     source: "https://www.ambitojuridico.com/sites/default/files/BancoMedios/Archivos/d-0325-13%20%28minhacienda%29.doc",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=posesion; source_date=2013-03-14; La República (2013-03-14): https://www.larepublica.co/economia/maiguashca-y-meisel-se-posesionaron-como-codirectores-del-banco-de-la-republica-2034236. Date is the successor's (Meisel) swearing-in, not a stated last day of Echavarría. Decree 0325 of 28 Feb 2013 names Meisel replacing Echavarría (seen in search snippet of ambitojuridico .doc; fetch returned 403)."}
+  - {member: "Fernando Tenjo", kind: exit, date: 2013-03-14, role: codirector, confidence: medium,
+     note: "Term ended; replaced by Maiguashca (Decree 0325/2013). Date = successor swearing-in",
+     source: "https://www.ambitojuridico.com/sites/default/files/BancoMedios/Archivos/d-0325-13%20%28minhacienda%29.doc",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=posesion; source_date=2013-03-14; La República (2013-03-14): https://www.larepublica.co/economia/maiguashca-y-meisel-se-posesionaron-como-codirectores-del-banco-de-la-republica-2034236. Date is the successor's (Maiguashca) swearing-in. Decree 0325 of 28 Feb 2013 (search snippet only) names Maiguashca replacing Tenjo. La República (4-o-3-75 article) noted new members could not attend before the decree/posesión."}
+  - {member: "Ana Fernanda Maiguashca", kind: entry, date: 2013-03-14, role: codirector, confidence: high,
+     note: "Replaces Tenjo",
+     source: "https://www.larepublica.co/economia/maiguashca-y-meisel-se-posesionaron-como-codirectores-del-banco-de-la-republica-2034236",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=posesion; source_date=2013-03-14; La República (2013-03-14): https://www.larepublica.co/economia/maiguashca-y-meisel-se-posesionaron-como-codirectores-del-banco-de-la-republica-2034236. Article dated 14 Mar 2013 reports the swearing-in of Maiguashca and Meisel. Designation announced 2013-02-21; decree 0325 dated 2013-02-28."}
+  - {member: "Adolfo Meisel", kind: entry, date: 2013-03-14, role: codirector, confidence: high,
+     note: "Replaces Echavarría",
+     source: "https://www.larepublica.co/economia/maiguashca-y-meisel-se-posesionaron-como-codirectores-del-banco-de-la-republica-2034236",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=posesion; source_date=2013-03-14; La República (2013-03-14): https://www.larepublica.co/economia/maiguashca-y-meisel-se-posesionaron-como-codirectores-del-banco-de-la-republica-2034236. Same source as Maiguashca."}
+  - {member: "José Darío Uribe", kind: exit, date: 2017-01-03, role: gerente, confidence: high,
+     note: "12-year maximum (2005-2017)",
+     source: "https://es.wikipedia.org/wiki/Banco_de_la_República_(Colombia)",
+     verified: false,
+     checked: "2026-11-14 (D30): month_only; date_type=posesion; source_date=2017-01; El Tiempo (2017-01-04): https://www.eltiempo.com/economia/sectores/juan-jose-echavarria-se-posesiona-como-nuevo-gerente-general-del-banco-de-la-republica-49341. No source states Uribe's own last day; successor sworn in 2017-01-04, so exit is on or just before that date. Config 2017-01-03 is an inference."}
+  - {member: "Juan José Echavarría", kind: entry, date: 2017-01-04, role: gerente, confidence: high,
+     note: "Elected 2016-12-12 for 2017-2021",
+     source: "https://www.eltiempo.com/economia/sectores/juan-jose-echavarria-se-posesiona-como-nuevo-gerente-general-del-banco-de-la-republica-49341",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=posesion; source_date=2017-01-04; El Tiempo (2017-01-04): https://www.eltiempo.com/economia/sectores/juan-jose-echavarria-se-posesiona-como-nuevo-gerente-general-del-banco-de-la-republica-49341. BanRep's own note URL 'comunicado-04-01-2017' also appeared in search results (not fetched, per project rule)."}
+  - {member: "Carlos Gustavo Cano", kind: exit, date: 2017-01-31, role: codirector, confidence: medium,
+     note: "12-year maximum; replaced by Hernández",
+     source: "https://www.larepublica.co/economia/gerardo-hernandez-es-el-codirector-numero-22-2474686",
+     verified: false,
+     checked: "2026-11-14 (D30): not_confirmed; date_type=other; source_date=None; BanRep minutes Jan 2017 (search-result snippet only; banrep.gov.co not fetched) (2017): https://www.banrep.gov.co/en/minutes-01-2017. Only evidence: Cano attended the 27 Jan 2017 meeting (search snippet of minutes); successor Hernández designated by decree 2017-02-21 (La República) and sworn in 2017-03-15. Exact exit day not found."}
+  - {member: "César Vallejo", kind: exit, date: 2017-02-28, role: codirector, confidence: low,
+     note: "Two terms ended; replaced by Ocampo. May have sat until Ocampo's May swearing-in",
+     source: "https://www.eltiempo.com/economia/sectores/jose-antonio-ocampo-renuncia-a-la-junta-del-emisor-445012",
+     verified: false,
+     checked: "2026-11-14 (D30): not_confirmed; date_type=other; source_date=None; Decreto 749 de 2017 (dmsjuridica) (2017-05-10): https://www.dmsjuridica.com/buscador_20179478954/legislacion/decretos/2023/08/17/decreto-749-de-2017/. Decree 749/2017 cites Decreto 319 of 28 Feb 2017 naming Ocampo in replacement of Vallejo; Ocampo was sworn in ~2017-05-22. No source gives Vallejo's last day; he may have sat until Ocampo's posesión (Mar-Apr meetings unverified)."}
+  - {member: "José Antonio Ocampo", kind: entry, date: 2017-02-28, role: codirector, confidence: medium,
+     note: "Designated 28 Feb 2017; sworn in ~2017-05-22",
+     source: "https://www.elcolombiano.com/negocios/economia/asumen-tres-cargos-de-peso-economico-JJ6586308",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=decreto; source_date=2017-02-28; Decreto 749 de 2017 (dmsjuridica) (2017-05-10): https://www.dmsjuridica.com/buscador_20179478954/legislacion/decretos/2023/08/17/decreto-749-de-2017/. Config date = appointment decree 319 of 28 Feb 2017 (date stated in decree 749). Actual swearing-in: El Colombiano (published 2017-05-23, print) 'El presidente Juan Manuel Santos posesionó ayer a José Antonio Ocampo como codirector' -> 2017-05-22. For attendance-based treatment the posesión date (2017-05-22) is likely more relevant."}
+  - {member: "Gerardo Hernández", kind: entry, date: 2017-03-15, role: codirector, confidence: high,
+     note: "Replaces Cano",
+     source: "https://www.ambitojuridico.com/sites/default/files/BancoMedios/Archivos/comunicadosantosdesignagerardohernandezcomomiembrodeldirectoriodelbancodelarepublica-17.pdf",
+     verified: false,
+     checked: "2026-11-14 (D30): confirmed; source is a banrep.gov.co page title seen in search results, not fetched (D10); date_type=posesion; source_date=2017-03-15; Banco de la República press release (seen in search results; not fetched per project rule) (2017-03-15): https://banrep.gov.co/es/comunicado-15-03-2017. Quote is the page title as shown in search results; date taken from URL slug comunicado-15-03-2017. Decree signed 2017-02-21 per La República ('hoy firmé decreto que nombra a Gerardo Hernández Correa'). No press article with the explicit day was fetched."}
+  - {member: "Adolfo Meisel", kind: exit, date: 2018-06-30, role: codirector, confidence: high,
+     note: "Resigned to become rector of Universidad del Norte (Decree 1124/2018)",
+     source: "https://www.dmsjuridica.com/buscador_20179478954/legislacion/decretos/2023/08/18/decreto-1124-de-2018/?pdf=52024",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=decreto; source_date=2018-06-30; Decreto 1124 de 2018 (dmsjuridica) (2018-06-29 (D.O. 50.639)): https://www.dmsjuridica.com/buscador_20179478954/legislacion/decretos/2023/08/18/decreto-1124-de-2018/?pdf=52024. Exact match."}
+  - member: Carolina Soto
+    kind: entry
+    date: 2018-07-26          # Portafolio (online 26 Jul, print 27 Jul) says sworn in 'ayer'; first meeting 2018-07-27 either way
+    role: codirector
+    confidence: medium
+    note: Filled the vacancy left by Adolfo Meisel
+    source: https://www.banrep.gov.co/es/noticias/carolina-soto-se-posesiona-como-codirectora-del-banco-de-la-republica
+    verified: false
+    checked: "2026-11-14 (D30): month_only; date_type=posesion; source_date=2018-07; Portafolio (2018-07-26 21:12 (online timestamp; print edition of 27 Jul)): https://www.portafolio.co/economia/carolina-soto-se-estrena-hoy-en-el-banrepublica-519480. Day stated only relatively ('ayer'). The same article says the board meeting where she debuts starts 'hoy a las 8 a.m.'; La República (2018-07-27) says 'Hoy tendrá lugar la séptima reunión ordinaria ... Esta también será la primera reunión de codirectora Carolina Soto Losada' -> meeting 2018-07-27, so 'ayer' = 2018-07-26 (consistent with config). The config comment '25 Jul' comes from reading 'ayer' against the online timestamp; that reading is inconsistent with the meeting date. First meeting (inicio_funciones): 2018-07-27. Earlier: Santos visited BanRep with her on 2018-07-19 (Portafolio), i.e. designation/announcement."
+  - {member: "Mauricio Cárdenas", kind: exit, date: 2018-08-07, role: minhacienda, confidence: high,
+     note: "End of Santos government",
+     source: "https://en.wikipedia.org/wiki/Ministry_of_Finance_and_Public_Credit",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=posesion; source_date=2018-08-07; Radio Nacional (2018-08-08): https://www.radionacional.co/cultura/se-posesiono-el-gabinete-paritario-de-ivan-duque. Change of government; successor cabinet sworn in on inauguration day. La FM ('En su primer acto de gobierno, el presidente Iván Duque posesionó a su gabinete') confirms but its page shows no date."}
+  - {member: "Alberto Carrasquilla", kind: entry, date: 2018-08-07, role: minhacienda, confidence: high,
+     note: "Duque government starts",
+     source: "https://en.wikipedia.org/wiki/Ministry_of_Finance_and_Public_Credit",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=posesion; source_date=2018-08-07; La FM (undated page) + Radio Nacional (2018-08-08) (2018-08 (La FM; no date on page)): https://www.lafm.com.co/politica/ivan-duque-posesiono-en-la-casa-de-narino-a-su-gabinete-de-gobierno-118938. Day inferred from 'primer acto de gobierno' (inauguration 2018-08-07); no decree fetched."}
+  - {member: "Juan Pablo Zárate", kind: exit, date: 2019-09-09, role: codirector, confidence: medium,
+     note: "Named Vice Minister of Finance; replaced by Steiner",
+     source: "https://abceconomia.co/2019/09/10/juan-pablo-zarate-fue-designado-como-viceministro-tecnico-de-minhacienda/",
+     verified: false,
+     checked: "2026-11-14 (D30): month_only; date_type=anuncio; source_date=2019-09; ABC Economía (quoting President Duque) (2019-09-10): https://abceconomia.co/2019/09/10/juan-pablo-zarate-fue-designado-como-viceministro-tecnico-de-minhacienda/. 2019-09-09 is the announcement of his designation as vice minister (Valora Analitik 2019-09-09: 'sale este mes'). Effective exit was planned for mid-September 2019; exact day not found. Successor Steiner sworn in 2019-10-08."}
+  - {member: "Roberto Steiner", kind: entry, date: 2019-10-08, role: codirector, confidence: high,
+     note: "Decree 1811/2019; replaces Zárate",
+     source: "https://www.valoraanalitik.com/?p=54015",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=posesion; source_date=2019-10-08; Valora Analitik (2019-10-08): https://www.valoraanalitik.com/?p=54015. Decree 1811/2019 not checked."}
+  - {member: "José Antonio Ocampo", kind: exit, date: 2020-01-01, role: codirector, confidence: high,
+     note: "Resignation effective 1 Jan 2020",
+     source: "https://www.eltiempo.com/economia/sectores/jose-antonio-ocampo-renuncia-a-la-junta-del-emisor-445012",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=salida; source_date=2020-01-01; Portafolio (2019-12-18): https://www.portafolio.co/economia/jose-antonio-ocampo-renuncia-como-codirector-del-banco-de-la-republica-536670. Resignation announced 2019-12-18; effective 2020-01-01."}
+  - {member: "Arturo Galindo", kind: entry, date: 2020-02-01, role: codirector, confidence: medium,
+     note: "Replaces Ocampo; sworn in Feb 2020 (month-level)",
+     source: "https://www.elespectador.com/?p=2963910",
+     verified: false,
+     checked: "2026-11-14 (D30): month_only; date_type=posesion; source_date=2020-02; El Espectador (2021-04-05): https://www.elespectador.com/?p=2963910. Exact day not found. Designation announced by Duque on 2019-12-27 (La República snippet). BanRep note 'arturo-galindo-tomo-posesion...' exists but was not fetched."}
+  - {member: "Juan José Echavarría", kind: exit, date: 2021-01-03, role: gerente, confidence: high,
+     note: "End of 4-year term",
+     source: "https://es.wikipedia.org/wiki/Banco_de_la_República_(Colombia)",
+     verified: false,
+     checked: "2026-11-14 (D30): month_only; date_type=posesion; source_date=2021-01; El Heraldo (2021-01-06 (URL 2021/01/05)): https://www.elheraldo.co/economia/2021/01/05/leonardo-villar-asumio-como-gerente-del-banco-de-la-republica-785068/. No source states Echavarría's own last day; successor sworn in Monday 2021-01-04."}
+  - {member: "Leonardo Villar", kind: entry, date: 2021-01-04, role: gerente, confidence: high,
+     note: "Elected Dec 2020; re-elected 2024 for 2025-2029",
+     source: "https://www.elheraldo.co/economia/2021/01/05/leonardo-villar-asumio-como-gerente-del-banco-de-la-republica-785068/",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=posesion; source_date=2021-01-04; El Heraldo (2021-01-06 (URL 2021/01/05)): https://www.elheraldo.co/economia/2021/01/05/leonardo-villar-asumio-como-gerente-del-banco-de-la-republica-785068/. 'este lunes' = Monday 2021-01-04. BanRep note 'leonardo-villar-gomez-se-posesiono...' appeared in search results (not fetched). Elected 2020-12-10."}
+  - {member: "Ana Fernanda Maiguashca", kind: exit, date: 2021-02-24, role: codirector, confidence: medium,
+     note: "End of term (Decrees 177-178/2021). Date = successors' swearing-in",
+     source: "https://www.noticiasrcn.com/economia/duque-nombro-a-dos-nuevos-codirectores-del-banco-de-la-republica-375122",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=posesion; source_date=2021-02-24; El País (Cali) (2021-02-24): https://www.elpais.com.co/economia/presidente-duque-posesiono-a-dos-nuevos-codirectores-del-banco-de-la-republica.html. Date is the successors' swearing-in (Wed 2021-02-24). Decrees 177 and 178 issued Tue 2021-02-23 (Valora Analitik). Her own last day not stated; last meeting before that was in January 2021."}
+  - {member: "Gerardo Hernández", kind: exit, date: 2021-02-24, role: codirector, confidence: medium,
+     note: "End of term. Date = successors' swearing-in",
+     source: "https://www.noticiasrcn.com/economia/duque-nombro-a-dos-nuevos-codirectores-del-banco-de-la-republica-375122",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=posesion; source_date=2021-02-24; El País (Cali) (2021-02-24): https://www.elpais.com.co/economia/presidente-duque-posesiono-a-dos-nuevos-codirectores-del-banco-de-la-republica.html. Same as Maiguashca: successors' swearing-in date."}
+  - {member: "Mauricio Villamizar", kind: entry, date: 2021-02-24, role: codirector, confidence: medium,
+     note: "Sworn in Wed 24 Feb 2021 (inferred)",
+     source: "https://www.valoraanalitik.com/dos-nuevos-codirectores-del-banrep-tomaran-posesion-este-miercoles/",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=posesion; source_date=2021-02-24; El Tiempo (2021-02-24): https://www.eltiempo.com/politica/gobierno/duque-posesiono-a-los-dos-nuevos-codirectores-del-banrepublica-569196. Decree 177/178 dated 2021-02-23 (Valora Analitik 2021-02-23). First meeting expected Fri 2021-02-26."}
+  - {member: "Bibiana Taboada", kind: entry, date: 2021-02-24, role: codirector, confidence: medium,
+     note: "Sworn in with Villamizar",
+     source: "https://www.valoraanalitik.com/dos-nuevos-codirectores-del-banrep-tomaran-posesion-este-miercoles/",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=posesion; source_date=2021-02-24; El Tiempo (2021-02-24): https://www.eltiempo.com/politica/gobierno/duque-posesiono-a-los-dos-nuevos-codirectores-del-banrepublica-569196. Same as Villamizar."}
+  - {member: "Arturo Galindo", kind: exit, date: 2021-03-01, role: codirector, confidence: medium,
+     note: "Resigned, early March 2021 (month-level)",
+     source: "https://www.valoraanalitik.com/?p=108873",
+     verified: false,
+     checked: "2026-11-14 (D30): month_only; date_type=salida; source_date=2021-03; Valora Analitik (2021-03-25): https://www.valoraanalitik.com/?p=116414. Exact day not found. Earlier statements: El Espectador 2020-12-09 'Hasta febrero de 2021 estará como miembro de la Junta'; Valora 2021-02-04 'seguro será antes de comenzar marzo'; Valora 2021-02-19 says he expected to attend the Fri 2021-02-26 meeting. So he likely attended 26 Feb and left early March."}
+  - {member: "Jaime Jaramillo", kind: entry, date: 2021-04-05, role: codirector, confidence: high,
+     note: "Decree 293/2021; replaces Galindo",
+     source: "https://radionacional.co/actualidad/jaime-jaramillo-se-posesiono-como-codirector-del-banco-de-la-republica",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=posesion; source_date=2021-04-05; Radio Nacional (2021-04-05): https://radionacional.co/actualidad/jaime-jaramillo-se-posesiono-como-codirector-del-banco-de-la-republica. Valora 2021-04-04: 'tomará posesión de su cargo mañana lunes, 5 de abril de 2021'. Appointment Decree 293 of 2021-03-25 (La República 2021-03-25). Designation announced 2021-02-12."}
+  - {member: "Alberto Carrasquilla", kind: exit, date: 2021-05-03, role: minhacienda, confidence: high,
+     note: "Resigned after the tax reform was withdrawn",
+     source: "https://www.infobae.com/america/colombia/2021/05/03/ivan-duque-designa-a-jose-manuel-restrepo-como-nuevo-ministro-de-hacienda/",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=salida; source_date=2021-05-03; Infobae (2021-05-03): https://www.infobae.com/america/colombia/2021/05/03/se-oficializa-la-renuncia-del-ministro-de-hacienda-alberto-carrasquilla-tras-la-fallida-reforma-tributaria/. Resignation made official Mon 2021-05-03 (press release). Decree 458 of 2021-05-04 then put Vice Minister Juan Alberto Londoño in charge (encargo) of the ministry (cited in Decree 481/2021)."}
+  - {member: "José Manuel Restrepo", kind: entry, date: 2021-05-18, role: minhacienda, confidence: high,
+     note: "Designated 3 May; sworn in 4 May",
+     source: "https://www.portafolio.co/economia/gobierno/presidente-duque-posesiona-a-jose-manuel-restrepo-como-ministro-de-hacienda-552053",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date changed from 2021-05-03: Designated 2021-05-03; Decree 481 of 2021-05-13 (Juan Alberto Londoño acting 4-13 May); sworn in 2021-05-18. Previous config date 2021-05-03 was the designation; date_type=posesion; source_date=2021-05-18; La República (2021-05-18): https://www.larepublica.co/economia/presidente-posesiono-a-jose-manuel-restrepo-como-ministro-de-hacienda-y-credito-publico-3172028. Config 2021-05-03 is the designation (anuncio, Infobae 2021-05-03). Decree 481 of 2021-05-13 (D.O. 51.673) names Restrepo and ends the encargo of Juan Alberto Londoño made by Decree 458 of 2021-05-04. So 4-13 May the acting minister was Londoño, not Restrepo; swearing-in Tue 2021-05-18 (Portafolio 2021-05-18 too). Config note 'sworn in 4 May' is not supported."}
+  - member: Carolina Soto
+    kind: exit
+    date: 2021-08-27          # resignation reported by Valora Analitik; she skipped the 2021-08-30 session
+    role: codirector
+    confidence: high
+    note: Resigned in a letter to President Duque
+    source: https://www.valoraanalitik.com/?p=138313
+    verified: true
+    checked: "2026-11-14 (D30): confirmed; date_type=salida; source_date=2021-08-27; Consejo de Estado, Sección Quinta, auto 2022-02-17 (rad. 11001-03-28-000-2021-00051-00), summarising the claim (2022-02-17): https://www.consejodeestado.gov.co/wp-content/uploads/2022/ExminCarras2.pdf. Date of the resignation letter/announcement. Press: Valora Analitik 2021-08-27 ('presentó su renuncia ... en carta dirigida al presidente'; 'no asistirá a la Junta Directiva ... del próximo lunes 30 de agosto'); El Heraldo ('presentó este viernes su renuncia'). No acceptance-decree date found; her last attended meeting would be July 2021."
+  - {member: "Alberto Carrasquilla", kind: entry, date: 2021-09-01, role: codirector, confidence: medium,
+     note: "Designated 2021-08-30 to replace Soto; exact swearing-in not found",
+     source: "https://www.bloomberglinea.com/2021/08/30/alberto-carrasquilla-vuelve-al-banco-de-la-republica-pero-ahora-como-codirector/",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date changed from 2021-09-03: Decree 1032 of 2021-09-01 names him to Soto's seat; 2021-09-03 was the public announcement (previous config date); date_type=decreto; source_date=2021-09-01; Consejo de Estado, Sección Quinta, auto 2022-02-17 (2022-02-17): https://www.consejodeestado.gov.co/wp-content/uploads/2022/ExminCarras2.pdf. Decree dated 2021-09-01. Config 2021-09-03 matches the public 'official' announcement: Portafolio 2021-09-03 'fue nombrado oficialmente este viernes como codirector'; Forbes 2021-09-03. Designation announced 2021-08-30 (Bloomberg Línea). Swearing-in date not found."}
+  - {member: "José Manuel Restrepo", kind: exit, date: 2022-08-07, role: minhacienda, confidence: high,
+     note: "End of Duque government",
+     source: "https://en.wikipedia.org/wiki/Ministry_of_Finance_and_Public_Credit",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=posesion; source_date=2022-08-07; Ministerio de Hacienda press release (2022-08-07): https://www.minhacienda.gov.co/w/presidente-gustavo-petro-posesiona-a-jose-antonio-ocampo-como-nuevo-ministro-de-hacienda-y-credito-publico. Successor's swearing-in at change of government."}
+  - {member: "José Antonio Ocampo", kind: entry, date: 2022-08-07, role: minhacienda, confidence: high,
+     note: "Petro government starts",
+     source: "https://en.wikipedia.org/wiki/Ministry_of_Finance_and_Public_Credit",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=posesion; source_date=2022-08-07; Ministerio de Hacienda press release (2022-08-07): https://www.minhacienda.gov.co/w/presidente-gustavo-petro-posesiona-a-jose-antonio-ocampo-como-nuevo-ministro-de-hacienda-y-credito-publico. Exact match."}
+  - {member: "Alberto Carrasquilla", kind: exit, date: 2022-11-24, role: codirector, confidence: low,
+     note: "Consejo de Estado annulled the appointment; real exit between 2022-11-24 and 2023-01-27",
+     source: "https://www.consejodeestado.gov.co/news/24-nov-2022.htm",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=other; source_date=2022-11-24; Bloomberg Línea (2022-11-24 20:55): https://www.bloomberglinea.com/2022/11/25/alberto-carrasquilla-debera-salir-del-banrep-consejo-de-estado-tumbo-nombramiento/. Config date = Consejo de Estado ruling annulling the appointment (Thu 2022-11-24). Formal exit: Decree 110 of 2023-01-26 states 'mediante Decreto número 2419 del 9 de diciembre de 2022 se aceptó la renuncia presentada por el doctor Alberto Carrasquilla Barrera'. Attendance: the 25 Nov 2022 meeting may have been his last (BanRep wording 'pudo ser la última reunión', search snippet); Bloomberg Línea 2022-12-16: 'Alberto Carrasquilla no participó de la reunión de este viernes tras la anulación de su nombramiento'."}
+  - {member: "Olga Lucía Acosta", kind: entry, date: 2023-01-27, role: codirector, confidence: high,
+     note: "Replaces Carrasquilla; first meeting 27 Jan",
+     source: "https://www.larepublica.co/economia/petro-designo-a-olga-lucia-acosta-como-nueva-codirectora-del-banco-de-la-republica-3501642",
+     verified: false,
+     checked: "2026-11-14 (D30): confirmed; source is a banrep.gov.co page title seen in search results, not fetched (D10); date_type=posesion; source_date=2023-01-27; Banco de la República note (seen in search results; not fetched per project rule) (2023-01): https://www.banrep.gov.co/es/noticias/olga-lucia-acosta-se-posesiono-codirectora-banco-republica. Quote is the page title in search results. Appointment Decree 110 dated 2023-01-26 (fetched, D.O. 52.289): 'Nombrar como miembro de dedicación exclusiva ... a la doctora Olga Lucía Acosta Navarro'. Designation announced 2022-12-02 (Valora Analitik). No fetched press article states 27 Jan explicitly."}
+  - {member: "José Antonio Ocampo", kind: exit, date: 2023-04-26, role: minhacienda, confidence: medium,
+     note: "Cabinet shake-up (26 or 28 Apr)",
+     source: "https://www.larepublica.co/economia/ricardo-bonilla-reemplazara-a-jose-antonio-ocampo-como-jefe-de-minhacienda-3601890",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=anuncio; source_date=2023-04-26; Bloomberg Línea (2023-04-26): https://bloomberglinea.com/latinoamerica/colombia/petro-acepta-renuncia-del-ministro-jose-antonio-ocampo/. Resignation accepted Wed 2023-04-26; successor Bonilla sworn in 2023-05-01, and Ocampo was in handover until then. Acceptance decree not found."}
+  - {member: "Ricardo Bonilla", kind: entry, date: 2023-05-01, role: minhacienda, confidence: medium,
+     note: "Replaces Ocampo",
+     source: "https://en.wikipedia.org/wiki/Ministry_of_Finance_and_Public_Credit",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=posesion; source_date=2023-05-01; Ministerio de Hacienda press release (PDF hosted by Camacol) (2023-05-01): https://camacol.co/sites/default/files/descargables/COMUNICADO%20DE%20PRENSA%20MINHACIENDA%20NACIONAL%20DE%202023.pdf. Exact match."}
+  - {member: "Ricardo Bonilla", kind: exit, date: 2024-12-04, role: minhacienda, confidence: high,
+     note: "Resignation requested (UNGRD case)",
+     source: "https://forbes.co/2024/12/04/actualidad/diego-guevara-reemplazara-a-ricardo-bonilla-como-ministro-de-hacienda",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=salida; source_date=2024-12-04; Forbes Colombia (2024-12-04): https://forbes.co/2024/12/04/actualidad/diego-guevara-reemplazara-a-ricardo-bonilla-como-ministro-de-hacienda. Date the resignation was requested and received. Blu Radio 2024-12-09 says the decree accepting it was still to be issued, so formal acceptance is later than 4 Dec (exact decree date not found)."}
+  - {member: "Diego Guevara", kind: entry, date: 2024-12-04, role: minhacienda, confidence: medium,
+     note: "Acting minister from 4 Dec 2024; formally sworn in 2025-01-29",
+     source: "https://www.bluradio.com/nacion/diego-guevara-sera-ministro-encargado-para-avanzar-en-tramite-de-ley-de-financiamiento-rg10",
+     verified: false,
+     checked: "2026-11-14 (D30): confirmed_different_date; date_type=posesion; source_date=2025-01-29; NTN24 (2025-03-18): https://www.ntn24.com/noticias-economia/el-ministro-de-hacienda-de-colombia-diego-guevara-renuncia-un-mes-y-medio-despues-de-su-posesion-545264. 2024-12-04 is the designation (anuncio, Forbes). Acting (encargado) status: Blu Radio 2024-12-09 'El Gobierno nacional emitirá un decreto aceptando la renuncia de Ricardo Bonilla y delegando a Diego Guevara como ministro de Hacienda encargado' -> encargo decree was not yet issued on 9 Dec; exact encargo date not found. Formal swearing-in as minister 2025-01-29 (NTN24 photo caption)."}
+  - {member: "Roberto Steiner", kind: exit, date: 2025-01-31, role: codirector, confidence: medium,
+     note: "Not renewed; last meeting 31 Jan 2025; replaced by Moisá",
+     source: "https://www.valoraanalitik.com/salen-steiner-y-jaramillo-como-codirectores-del-banrep-presidencia-los-notifico/",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=other; source_date=2025-01-31; Valora Analitik (2025-01-17): https://www.valoraanalitik.com/salen-steiner-y-jaramillo-como-codirectores-del-banrep-presidencia-los-notifico/. Prospective statement (published before the meeting) of his last meeting. Legal end of term / successor start: successors joined on 2025-02-28."}
+  - {member: "Jaime Jaramillo", kind: exit, date: 2025-01-31, role: codirector, confidence: medium,
+     note: "Not renewed; last meeting 31 Jan 2025; replaced by Giraldo",
+     source: "https://www.valoraanalitik.com/salen-steiner-y-jaramillo-como-codirectores-del-banrep-presidencia-los-notifico/",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=other; source_date=2025-01-31; Valora Analitik (2025-01-17): https://www.valoraanalitik.com/salen-steiner-y-jaramillo-como-codirectores-del-banrep-presidencia-los-notifico/. Same as Steiner."}
+  - {member: "Laura Moisá", kind: entry, date: 2025-02-28, role: codirector, confidence: high,
+     note: "First meeting 28 Feb; replaces Steiner",
+     source: "https://www.portafolio.co/economia/finanzas/banco-de-la-republica-recibio-a-los-nuevos-codirectores-laura-moisa-y-cesar-giraldo-624862",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=inicio_funciones; source_date=2025-02-28; Portafolio (2025-02-28): https://www.portafolio.co/economia/finanzas/banco-de-la-republica-recibio-a-los-nuevos-codirectores-laura-moisa-y-cesar-giraldo-624862. Photo caption: codirectors 'a partir del 28 de febrero de 2025'. Posesión date not stated; replaces Steiner."}
+  - {member: "César Giraldo", kind: entry, date: 2025-02-28, role: codirector, confidence: high,
+     note: "First meeting 28 Feb; replaces Jaramillo",
+     source: "https://www.portafolio.co/economia/finanzas/banco-de-la-republica-recibio-a-los-nuevos-codirectores-laura-moisa-y-cesar-giraldo-624862",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=inicio_funciones; source_date=2025-02-28; Portafolio (2025-02-28): https://www.portafolio.co/economia/finanzas/banco-de-la-republica-recibio-a-los-nuevos-codirectores-laura-moisa-y-cesar-giraldo-624862. Replaces Jaramillo."}
+  - {member: "Diego Guevara", kind: exit, date: 2025-03-18, role: minhacienda, confidence: high,
+     note: "Resigned over budget differences",
+     source: "https://www.vanguardia.com/colombia/2025/03/18/renuncio-diego-guevara-ministro-de-hacienda-esta-es-la-razon/",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=anuncio; source_date=2025-03-18; NTN24 (2025-03-18): https://www.ntn24.com/noticias-economia/el-ministro-de-hacienda-de-colombia-diego-guevara-renuncia-un-mes-y-medio-despues-de-su-posesion-545264. Resignation announced 2025-03-18; successor sworn in the week of 24-27 Mar 2025."}
+  - {member: "Germán Ávila", kind: entry, date: 2025-03-25, role: minhacienda, confidence: medium,
+     note: "Swearing-in announced for 25 Mar 2025",
+     source: "https://www.portafolio.co/economia/gobierno/german-avila-plazas-sera-el-nuevo-ministro-de-hacienda-626176",
+     verified: false,
+     checked: "2026-11-14 (D30): month_only; date_type=posesion; source_date=2025-03; Valora Analitik (2025-03-27): https://www.valoraanalitik.com/?p=450437. Portafolio 2025-03-21 (prospective): 'El próximo martes 25 de marzo se posesionará Germán Ávila Plazas como nuevo ministro de Hacienda'; Portafolio 2025-03-24: 'Una vez tome posesión, que se espera suceda esta semana'. Consistent with 25 Mar but no post-event source states the day."}
+  - {member: "Germán Ávila", kind: exit, date: 2026-08-07, role: minhacienda, confidence: high,
+     note: "Resignation effective at the change of government",
+     source: "https://www.elheraldo.co/colombia/2026/08/06/german-avila-renuncio-al-ministerio-de-hacienda-nos-falto-tiempo-para-culminar-la-tarea-pero-salimos-con-el-alma-tranquila-y-con-la-conciencia-limpia/",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=salida; source_date=2026-08-07; El Heraldo (2026-08-06): https://www.elheraldo.co/colombia/2026/08/06/german-avila-renuncio-al-ministerio-de-hacienda-nos-falto-tiempo-para-culminar-la-tarea-pero-salimos-con-el-alma-tranquila-y-con-la-conciencia-limpia/. Resignation effective at the change of government."}
+  - {member: "Miguel Gómez Martínez", kind: entry, date: 2026-08-07, role: minhacienda, confidence: medium,
+     note: "Minister of President De la Espriella",
+     source: "https://forbes.co/2026/06/30/economia-y-finanzas/miguel-gomez-martinez-sera-el-ministro-de-hacienda-de-de-la-espriella/",
+     verified: true,
+     checked: "2026-11-14 (D30): confirmed; date_type=posesion; source_date=2026-08-07; Infobae (2026-08-08): https://www.infobae.com/colombia/2026/08/08/abelardo-de-la-espriella-posesiono-18-ministros-de-su-gabinete-fue-en-un-acto-privado-en-el-batallon-pichincha-de-cali/. Article lists 'Miguel Gómez Martínez (Hacienda)'. Designated 2026-06-30."}
+
+focal_member: Carolina Soto
+
+# Format regimes of the minutes (D21). `start` is the first meeting in the new format,
+# confirmed against the text by `parse`: every minute is classified from its own
+# headers and context length, and `format_regime_agrees` is false if that class is not
+# in `text_formats`. 2007-2011 has no corpus: its format is unknown (docs/fuentes.md).
+format_regimes:
+  - {name: long_2012, start: 2007-01-01, text_formats: [long]}          # background with subsections a.-d.
+  - {name: standard_2014, start: 2014-05-30, text_formats: [standard]}  # 1. contexto, 2. discusion, 3. decision
+  - {name: short_2019, start: 2019-06-21, text_formats: [short]}        # no macroeconomic context
+  - {name: mixed_2020, start: 2020-08-31, text_formats: [short, elements]}  # some minutes bring a brief context back
+  - {name: elements_2021, start: 2021-04-30, text_formats: [elements]}  # no headers; context as a list of elements
+
+# Transition window, in meetings, excluded from the main regime comparison.
+transition_meetings: 1
+
+lexical:
+  mattr_window: 100           # MATTR is NaN (with a flag) below this many tokens
+  mtld_threshold: 0.72
+  min_tokens: 200             # MTLD is NaN (with a flag) below this many tokens (D23)
+
+# Phase 4 key metrics (D23). Each one is computed in four versions: comparable core or
+# full minute, with or without boilerplate sentences.
+features:
+  # Lexicons are versioned and hashed into metrics_by_minute.csv; freeze them before
+  # Phase 5 (D24): a change in a hash makes earlier lexicon metrics not comparable.
+  technical_lexicon: lexicons/technical_terms.csv   # one source per term
+  hedging_lexicon: lexicons/hedging_terms.csv
+  adversatives_lexicon: lexicons/adversatives_terms.csv
+  pandemic_lexicon: lexicons/pandemic_terms.csv      # a priori, robustness only (D32)
+  vote_count_patterns: lexicons/vote_count_patterns.csv  # figure 29 detection criterion (D36)
+  full_minute_excluded_blocks: [attendance]          # name lists exist only in 2012-2020
+  novelty_history: 8              # bigram novelty against the previous 8 minutes (~1 year)
+  segment_size: 100               # segments: non-overlapping blocks of the core (D24)
+  segment_mattr_window: 50        # MATTR inside a segment (a 100-token window = TTR)
+  exploratory_figures: outputs/figures/exploratory   # inspection only, not the report
+  short_texts_doc: docs/nucleos_cortos.md            # generated table of short cores
+
+# Manual review of the comparable core (docs/revision_nucleos.md).
+core_review:
+  n_minutes: 10
+  per_format_regime: 2        # at least this many per format regime
+  output: docs/revision_nucleos.md
+
+preprocess:
+  boilerplate_min_minutes: 5   # a sentence repeated (normalized) in >= 5 minutes is boilerplate (D22)
+  boilerplate_min_words: 4     # shorter sentences are never flagged
+
+nlp:
+  spacy_model: es_core_news_md
+  # Multilingual sentence model, Spanish included (D37). Paragraph vector = mean of its
+  # sentence vectors, so the 128-subword limit applies per sentence, not per paragraph.
+  embedding_model: sentence-transformers/paraphrase-multilingual-mpnet-base-v2
+
+analysis:
+  hac_maxlags: 2
+  bootstrap_reps: 2000
+  event_window_meetings: 8
+  placebo_random_dates: 500
+  tables_dir: outputs/tables                # result tables (versioned, D25)
+  format_novelty_block: 3                   # first minutes of a format vs the rest (D26)
+  mattr_windows: [50, 75, 100, 150]         # robustness of minute-level MATTR (D26)
+  identification_doc: docs/identificacion.md
+  # Frozen main specification (D28): segmented regression `base` of D25 on the core
+  # without boilerplate. Everything else is labeled "robustez" or "exploratorio".
+  frozen_spec: {decision: D28, spec: base, metrics: [mtld_core_clean, mattr_core_clean, ttr_segment_core_clean]}
+  # Rule fixed in D28 to say whether a metric "supports" the exit drop: percentile of the
+  # local exit break in the random-date null (a) and in the post-period null (d).
+  support_percentile: 5.0
+  # Chronological table around the exit (D31): a member whose status at a meeting depends
+  # on an unverified date within this many days is listed apart, with that date.
+  unverified_date_margin_days: 30
+
+# External series for robustness controls (D29). Files are not versioned; see
+# data/external/README.md for where each one comes from.
+external:
+  dane_ipc_annex: data/external/dane/anex-IPC-Variacion-oct2026.xlsx   # public DANE file
+  policy_rate_csv: data/external/banrep/tasa_politica_monetaria.csv    # downloaded by hand
+
+# Robustness controls (D29), never part of the main specification.
+controls:
+  pandemic:                       # national health emergency (D29, D30)
+    start: 2020-03-12             # Resolución 385 de 2020 (MinSalud), 12 Mar 2020
+    end: 2022-06-30               # Resolución 666 de 2022 extended it to 30 Jun 2022; not renewed
+    source: "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=119957 ; https://normativa.colpensiones.gov.co/compilacion/docs/resolucion_minsaludps_0666_2022.htm ; La República 2022-06-21 (end on 30 Jun)"
+    note: "Decreto 417 de 2020 (17 Mar) declared the economic emergency; no meeting falls between 12 and 17 Mar 2020"
+    verified: true
+    # Sensitivity of the window end (D32). The calendar indicator above (end 2022-06-30) is
+    # the D29 one; these two ends are calendar cuts, not legal ends: the emergency was still
+    # in force on both dates (Res. 2230 of 2020-11-27 extended it to 2021-02-28; Res. 1913
+    # of 2021-11-25 to 2022-02-28).
+    end_alternatives:
+      - {end: 2020-12-31, note: "End of 2020: first year of the pandemic",
+         source: "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=149758"}
+      - {end: 2021-12-31, note: "End of 2021",
+         source: "https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No.%201913%20de%202021.pdf"}
+
+# Derived tables of figures 14-25 (`banrep-minutas textstats`, D34). Base: comparable
+# core without boilerplate, sentences in text order.
+textstats:
+  top_k: [10, 20, 50]             # concentration: share of tokens in a minute's k most frequent words
+  growth_step: 250                # checkpoints of the vocabulary growth curves, in tokens
+  permutations: 200               # random orders of the minutes of a period (seed: random_seed)
+  fixed_n_share: 0.75             # fixed-N comparison: this share of the smallest period's tokens
+  removal:                        # figure 17: MTLD without each of the most repeated words
+    periods: [focal, post]        # gap = mean MTLD(first) - mean MTLD(second)
+    top_n: 30
+  ngram_min_count: 5              # bigrams and trigrams (counts per period) kept if seen this often
+  positions_lexicon: lexicons/position_expressions.csv
+
+# Publication figures (docs/figuras.md, D27). Base data: comparable core without
+# boilerplate (`*_core_clean`); the notebook reads only data/processed/ and outputs/.
+viz:
+  figures_dir: outputs/figures
+  term_counts: term_counts_core.csv            # under paths.processed (`banrep-minutas terms`)
+  stopwords: lexicons/stopwords_es.txt         # display filter for figures 5 and 6 only
+  footer_source: "Fuente: Banco de la República, minutas de la Junta Directiva; cálculos propios."
+  footer_disclaimer: "Análisis personal; no representa a mi empleador."
+  base_note: "Base: núcleo comparable de cada minuta (discusión, decisión y voto; D39), sin boilerplate."
+  formats:                                     # width and height in inches, dpi
+    wide: {width: 12.0, height: 6.75, dpi: 240}      # 16:9 -> 2880 x 1620 px
+    portrait: {width: 8.0, height: 10.0, dpi: 270}   # 4:5  -> 2160 x 2700 px
+  rolling_meetings: 5                          # centred rolling median in the series
+  # D40: the labels name Soto because her period is the object of study; the texts keep
+  # the caution (association, collective texts). Short forms for tight spaces.
+  period_labels: {pre: "Antes de Soto (2012-2018)",
+                  focal: "Periodo de Carolina Soto en la Junta (jul-2018 a ago-2021)",
+                  post: "Después de Soto (2021-2026)",
+                  focal_pre_pandemic: "Soto antes de la pandemia (jul-2018 a feb-2020)"}  # D32, figure 13
+  period_short: {pre: "Antes de Soto", focal: "Periodo de Soto", post: "Después de Soto",
+                 focal_pre_pandemic: "Soto antes de la pandemia"}
+  format_labels:
+    long_2012: "Largo"
+    standard_2014: "Estándar"
+    short_2019: "Corto"
+    mixed_2020: "Mixto"
+    elements_2021: "Por elementos"
+  log_odds:
+    prior_scale: 1.0          # a0 = prior_scale x tokens of the whole corpus (Monroe et al. 2008)
+    min_count: 10             # a word must appear at least this often in the two periods
+    top_n: {wide: 10, portrait: 8}
+  heatmap:
+    top_n: {wide: 20, portrait: 28}
+    min_length: 3             # shorter tokens (e.g. "pb") are left out of the heatmap
+  # Figures 14-25 (D34)
+  vocab_turnover:                # figure 22: words on one side of the end of the 2018-2021 period
+    start: 2021-04-01            # the last 3 focal minutes (Apr-Jul 2021); "after" = every post minute
+    top_n: {wide: 14, portrait: 14}
+  words_over_time: [inflación, incertidumbre, riesgos, crecimiento, tasa, expectativas,
+                    demanda, choques, petróleo, fiscal, empleo, liquidez]   # figure 23 (D34)
+  position_labels:               # figure 24, categories of lexicons/position_expressions.csv
+    unanimidad: "Unanimidad"
+    mayoria: "Mayoría"
+    grupo: "Algunos, varios, otros"
+    uno: "Un miembro"
+    conteo: "Número de miembros"
+    voto: "Votación"
