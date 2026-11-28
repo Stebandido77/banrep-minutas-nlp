@@ -1,0 +1,89 @@
+column,scope,boilerplate,description
+minute_id,meta,,from minutes_meta
+meeting_date,meta,,from minutes_meta
+meeting_date_basis,meta,,from minutes_meta
+regime,meta,,from minutes_meta
+focal_present,meta,,from minutes_meta
+treatment_basis,meta,,from minutes_meta
+transition,meta,,from minutes_meta
+format_regime,meta,,from minutes_meta
+format_regime_agrees,meta,,from minutes_meta
+provenance_risk,meta,,from minutes_meta
+days_since_previous,meta,,days since the previous meeting in the corpus (large values flag missing minutes)
+technical_lexicon_sha256,meta,,SHA-256 of lexicons/technical_terms.csv (LF line endings)
+hedging_lexicon_sha256,meta,,SHA-256 of lexicons/hedging_terms.csv (LF line endings)
+adversatives_lexicon_sha256,meta,,SHA-256 of lexicons/adversatives_terms.csv (LF line endings)
+n_tokens_core_clean,comparable core (in_core),without,word tokens (numbers excluded)
+n_sentences_core_clean,comparable core (in_core),without,sentences with at least one word
+mattr_core_clean,comparable core (in_core),without,"moving-average type-token ratio, window `lexical.mattr_window`"
+mattr_short_core_clean,comparable core (in_core),without,"True if n_tokens < 100: mattr is NaN, not imputed"
+mtld_core_clean,comparable core (in_core),without,"measure of textual lexical diversity, threshold `lexical.mtld_threshold`"
+mtld_short_core_clean,comparable core (in_core),without,"True if n_tokens < 200: mtld is NaN, not imputed"
+mean_sentence_length_core_clean,comparable core (in_core),without,mean words per sentence
+fernandez_huerta_core_clean,comparable core (in_core),without,Fernández-Huerta readability (higher = easier)
+numeric_density_core_clean,comparable core (in_core),without,numeric expressions per 100 word tokens
+technical_density_core_clean,comparable core (in_core),without,technical terms (whole lexicon) per 100 tokens
+technical_manual_density_core_clean,comparable core (in_core),without,technical terms with source candidato_manual per 100 tokens
+technical_corpus_density_core_clean,comparable core (in_core),without,technical terms with source ngrama_frecuente_nucleo per 100 tokens
+hedging_density_core_clean,comparable core (in_core),without,hedging (cautela) markers per 100 tokens
+adversative_density_core_clean,comparable core (in_core),without,adversative and concessive markers per 100 tokens
+technical_types_core_clean,comparable core (in_core),without,distinct technical-lexicon terms used
+subordination_core_clean,comparable core (in_core),without,"subordinate clauses (advcl, acl, ccomp, csubj) per sentence"
+bigram_novelty_core_clean,comparable core (in_core),without,share of bigram types not used in the previous `features.novelty_history` minutes (NaN with a shorter history)
+tfidf_similarity_prev_core_clean,comparable core (in_core),without,TF-IDF cosine similarity with the previous minute
+n_tokens_core_all,comparable core (in_core),with,word tokens (numbers excluded)
+n_sentences_core_all,comparable core (in_core),with,sentences with at least one word
+mattr_core_all,comparable core (in_core),with,"moving-average type-token ratio, window `lexical.mattr_window`"
+mattr_short_core_all,comparable core (in_core),with,"True if n_tokens < 100: mattr is NaN, not imputed"
+mtld_core_all,comparable core (in_core),with,"measure of textual lexical diversity, threshold `lexical.mtld_threshold`"
+mtld_short_core_all,comparable core (in_core),with,"True if n_tokens < 200: mtld is NaN, not imputed"
+mean_sentence_length_core_all,comparable core (in_core),with,mean words per sentence
+fernandez_huerta_core_all,comparable core (in_core),with,Fernández-Huerta readability (higher = easier)
+numeric_density_core_all,comparable core (in_core),with,numeric expressions per 100 word tokens
+technical_density_core_all,comparable core (in_core),with,technical terms (whole lexicon) per 100 tokens
+technical_manual_density_core_all,comparable core (in_core),with,technical terms with source candidato_manual per 100 tokens
+technical_corpus_density_core_all,comparable core (in_core),with,technical terms with source ngrama_frecuente_nucleo per 100 tokens
+hedging_density_core_all,comparable core (in_core),with,hedging (cautela) markers per 100 tokens
+adversative_density_core_all,comparable core (in_core),with,adversative and concessive markers per 100 tokens
+technical_types_core_all,comparable core (in_core),with,distinct technical-lexicon terms used
+subordination_core_all,comparable core (in_core),with,"subordinate clauses (advcl, acl, ccomp, csubj) per sentence"
+bigram_novelty_core_all,comparable core (in_core),with,share of bigram types not used in the previous `features.novelty_history` minutes (NaN with a shorter history)
+tfidf_similarity_prev_core_all,comparable core (in_core),with,TF-IDF cosine similarity with the previous minute
+n_tokens_full_clean,full minute without blocks: attendance,without,word tokens (numbers excluded)
+n_sentences_full_clean,full minute without blocks: attendance,without,sentences with at least one word
+mattr_full_clean,full minute without blocks: attendance,without,"moving-average type-token ratio, window `lexical.mattr_window`"
+mattr_short_full_clean,full minute without blocks: attendance,without,"True if n_tokens < 100: mattr is NaN, not imputed"
+mtld_full_clean,full minute without blocks: attendance,without,"measure of textual lexical diversity, threshold `lexical.mtld_threshold`"
+mtld_short_full_clean,full minute without blocks: attendance,without,"True if n_tokens < 200: mtld is NaN, not imputed"
+mean_sentence_length_full_clean,full minute without blocks: attendance,without,mean words per sentence
+fernandez_huerta_full_clean,full minute without blocks: attendance,without,Fernández-Huerta readability (higher = easier)
+numeric_density_full_clean,full minute without blocks: attendance,without,numeric expressions per 100 word tokens
+technical_density_full_clean,full minute without blocks: attendance,without,technical terms (whole lexicon) per 100 tokens
+technical_manual_density_full_clean,full minute without blocks: attendance,without,technical terms with source candidato_manual per 100 tokens
+technical_corpus_density_full_clean,full minute without blocks: attendance,without,technical terms with source ngrama_frecuente_nucleo per 100 tokens
+hedging_density_full_clean,full minute without blocks: attendance,without,hedging (cautela) markers per 100 tokens
+adversative_density_full_clean,full minute without blocks: attendance,without,adversative and concessive markers per 100 tokens
+technical_types_full_clean,full minute without blocks: attendance,without,distinct technical-lexicon terms used
+subordination_full_clean,full minute without blocks: attendance,without,"subordinate clauses (advcl, acl, ccomp, csubj) per sentence"
+bigram_novelty_full_clean,full minute without blocks: attendance,without,share of bigram types not used in the previous `features.novelty_history` minutes (NaN with a shorter history)
+tfidf_similarity_prev_full_clean,full minute without blocks: attendance,without,TF-IDF cosine similarity with the previous minute
+n_tokens_full_all,full minute without blocks: attendance,with,word tokens (numbers excluded)
+n_sentences_full_all,full minute without blocks: attendance,with,sentences with at least one word
+mattr_full_all,full minute without blocks: attendance,with,"moving-average type-token ratio, window `lexical.mattr_window`"
+mattr_short_full_all,full minute without blocks: attendance,with,"True if n_tokens < 100: mattr is NaN, not imputed"
+mtld_full_all,full minute without blocks: attendance,with,"measure of textual lexical diversity, threshold `lexical.mtld_threshold`"
+mtld_short_full_all,full minute without blocks: attendance,with,"True if n_tokens < 200: mtld is NaN, not imputed"
+mean_sentence_length_full_all,full minute without blocks: attendance,with,mean words per sentence
+fernandez_huerta_full_all,full minute without blocks: attendance,with,Fernández-Huerta readability (higher = easier)
+numeric_density_full_all,full minute without blocks: attendance,with,numeric expressions per 100 word tokens
+technical_density_full_all,full minute without blocks: attendance,with,technical terms (whole lexicon) per 100 tokens
+technical_manual_density_full_all,full minute without blocks: attendance,with,technical terms with source candidato_manual per 100 tokens
+technical_corpus_density_full_all,full minute without blocks: attendance,with,technical terms with source ngrama_frecuente_nucleo per 100 tokens
+hedging_density_full_all,full minute without blocks: attendance,with,hedging (cautela) markers per 100 tokens
+adversative_density_full_all,full minute without blocks: attendance,with,adversative and concessive markers per 100 tokens
+technical_types_full_all,full minute without blocks: attendance,with,distinct technical-lexicon terms used
+subordination_full_all,full minute without blocks: attendance,with,"subordinate clauses (advcl, acl, ccomp, csubj) per sentence"
+bigram_novelty_full_all,full minute without blocks: attendance,with,share of bigram types not used in the previous `features.novelty_history` minutes (NaN with a shorter history)
+tfidf_similarity_prev_full_all,full minute without blocks: attendance,with,TF-IDF cosine similarity with the previous minute
+soto_period,minute,,"Periodo respecto de Carolina Soto en la Junta: antes, soto o después (D40)."
+pandemic_window,minute,,Reunión dentro de la emergencia sanitaria (controls.pandemic): sí o no (D40).

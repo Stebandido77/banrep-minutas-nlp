@@ -1,0 +1,16 @@
+term,category,source,n_minutes_core,n_minutes_full,note,reviewed
+pero,adversativo,RAE y ASALE (2009): conjunción adversativa,47,79,,no
+sino,adversativo,RAE y ASALE (2009): conjunción adversativa,13,14,,no
+sin embargo,adversativo,Martín Zorraquino y Portolés (1999): conector contraargumentativo,32,57,,no
+no obstante,adversativo,Martín Zorraquino y Portolés (1999): conector contraargumentativo,32,60,,no
+en cambio,adversativo,Martín Zorraquino y Portolés (1999): conector contraargumentativo,1,1,,no
+por el contrario,adversativo,Martín Zorraquino y Portolés (1999): conector contraargumentativo,5,26,,no
+aun así,adversativo,Martín Zorraquino y Portolés (1999): conector contraargumentativo,3,5,,no
+aunque,concesivo,RAE y ASALE (2009): construcción concesiva,45,83,,no
+si bien,concesivo,RAE y ASALE (2009): construcción concesiva,47,61,,no
+a pesar de,concesivo,RAE y ASALE (2009): construcción concesiva,32,55,,no
+pese a,concesivo,RAE y ASALE (2009): construcción concesiva,6,24,,no
+aun cuando,concesivo,RAE y ASALE (2009): construcción concesiva,2,2,,no
+de todas formas,concesivo,Martín Zorraquino y Portolés (1999): conector contraargumentativo,1,1,,no
+mientras que,contrastivo,RAE y ASALE (2009): 'mientras que' con valor contrastivo,24,74,'mientras' solo no entra: suele ser temporal,no
+en contraste,contrastivo,candidato_manual: locución de contraste,8,24,,no

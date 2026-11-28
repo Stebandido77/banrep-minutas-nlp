@@ -1,0 +1,36 @@
+term,category,source,n_minutes_core,n_minutes_full,note,reviewed
+pandemia,enfermedad,OMS (2020-02-11): nombre de la enfermedad y del virus,19,24,,no
+pandemias,enfermedad,OMS (2020-02-11): nombre de la enfermedad y del virus,0,0,,no
+covid,enfermedad,OMS (2020-02-11): nombre de la enfermedad y del virus,1,3,,no
+coronavirus,enfermedad,OMS (2020-02-11): nombre de la enfermedad y del virus,2,3,,no
+sars,enfermedad,OMS (2020-02-11): nombre de la enfermedad y del virus,0,0,,no
+virus,enfermedad,OMS (2020-02-11): nombre de la enfermedad y del virus,2,2,,no
+epidemia,epidemiología,Vocabulario epidemiológico general (OMS/INS),0,0,,no
+epidemias,epidemiología,Vocabulario epidemiológico general (OMS/INS),0,0,,no
+epidemiológica,epidemiología,Vocabulario epidemiológico general (OMS/INS),1,1,,no
+epidemiológico,epidemiología,Vocabulario epidemiológico general (OMS/INS),0,0,,no
+epidemiológicas,epidemiología,Vocabulario epidemiológico general (OMS/INS),0,0,,no
+epidemiológicos,epidemiología,Vocabulario epidemiológico general (OMS/INS),0,0,,no
+contagio,epidemiología,Vocabulario epidemiológico general (OMS/INS),2,4,Uso no sanitario en 2026-07-31 (contagio de la inflación a otros precios); se deja hasta tu revisión,no
+contagios,epidemiología,Vocabulario epidemiológico general (OMS/INS),0,0,,no
+rebrote,epidemiología,Vocabulario epidemiológico general (OMS/INS),3,4,,no
+rebrotes,epidemiología,Vocabulario epidemiológico general (OMS/INS),1,2,,no
+variante delta,epidemiología,Vocabulario epidemiológico general (OMS/INS),1,1,,no
+ómicron,epidemiología,Vocabulario epidemiológico general (OMS/INS),0,0,,no
+emergencia sanitaria,medida sanitaria,Resolución 385 de 2020 (MinSalud): emergencia sanitaria y medidas,3,3,,no
+crisis sanitaria,medida sanitaria,Resolución 385 de 2020 (MinSalud): emergencia sanitaria y medidas,0,0,,no
+medidas sanitarias,medida sanitaria,Resolución 385 de 2020 (MinSalud): emergencia sanitaria y medidas,0,0,,no
+restricciones sanitarias,medida sanitaria,Resolución 385 de 2020 (MinSalud): emergencia sanitaria y medidas,0,1,,no
+confinamiento,medida sanitaria,Decreto 457 de 2020: aislamiento preventivo obligatorio,0,0,,no
+confinamientos,medida sanitaria,Decreto 457 de 2020: aislamiento preventivo obligatorio,0,0,,no
+cuarentena,medida sanitaria,Decreto 457 de 2020: aislamiento preventivo obligatorio,0,0,,no
+cuarentenas,medida sanitaria,Decreto 457 de 2020: aislamiento preventivo obligatorio,0,0,,no
+aislamiento,medida sanitaria,Decreto 457 de 2020: aislamiento preventivo obligatorio,2,4,Puede tener otro sentido; en el núcleo sus 2 ocurrencias son medidas sanitarias (2020-05-29 y 2021-03-26),no
+distanciamiento,medida sanitaria,Resolución 385 de 2020 (MinSalud): emergencia sanitaria y medidas,1,1,,no
+reapertura,medida sanitaria,Decreto 457 de 2020: aislamiento preventivo obligatorio,1,2,,no
+reaperturas,medida sanitaria,Decreto 457 de 2020: aislamiento preventivo obligatorio,0,0,,no
+vacuna,vacunación,Decreto 109 de 2021: Plan Nacional de Vacunación contra el COVID-19,0,1,,no
+vacunas,vacunación,Decreto 109 de 2021: Plan Nacional de Vacunación contra el COVID-19,0,0,,no
+vacunación,vacunación,Decreto 109 de 2021: Plan Nacional de Vacunación contra el COVID-19,0,1,,no
+vacunados,vacunación,Decreto 109 de 2021: Plan Nacional de Vacunación contra el COVID-19,0,0,,no
+inmunización,vacunación,Decreto 109 de 2021: Plan Nacional de Vacunación contra el COVID-19,0,0,,no

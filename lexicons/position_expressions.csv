@@ -1,0 +1,66 @@
+expression,category,reviewed,note
+por unanimidad,unanimidad,no,Decisión o postura de toda la Junta
+unánime,unanimidad,no,Decisión o postura de toda la Junta
+unánimes,unanimidad,no,Decisión o postura de toda la Junta
+unánimemente,unanimidad,no,Decisión o postura de toda la Junta
+todos los miembros,unanimidad,no,Decisión o postura de toda la Junta
+todos los codirectores,unanimidad,no,Decisión o postura de toda la Junta
+todos los directores,unanimidad,no,Decisión o postura de toda la Junta
+por mayoría,mayoria,no,Postura mayoritaria sin número
+la mayoría de los miembros,mayoria,no,Postura mayoritaria sin número
+la mayoría de los codirectores,mayoria,no,Postura mayoritaria sin número
+la mayoría de los directores,mayoria,no,Postura mayoritaria sin número
+mayoría de la junta,mayoria,no,Postura mayoritaria sin número
+una mayoría,mayoria,no,Postura mayoritaria sin número
+algunos miembros,grupo,no,Grupo sin número exacto
+algunos codirectores,grupo,no,Grupo sin número exacto
+algunos directores,grupo,no,Grupo sin número exacto
+varios miembros,grupo,no,Grupo sin número exacto
+varios codirectores,grupo,no,Grupo sin número exacto
+varios directores,grupo,no,Grupo sin número exacto
+otros miembros,grupo,no,Grupo sin número exacto
+otros codirectores,grupo,no,Grupo sin número exacto
+otros directores,grupo,no,Grupo sin número exacto
+unos miembros,grupo,no,Grupo sin número exacto
+unos codirectores,grupo,no,Grupo sin número exacto
+unos directores,grupo,no,Grupo sin número exacto
+los demás miembros,grupo,no,Grupo sin número exacto
+los demás codirectores,grupo,no,Grupo sin número exacto
+los demás directores,grupo,no,Grupo sin número exacto
+el resto de los miembros,grupo,no,Grupo sin número exacto
+el resto de los codirectores,grupo,no,Grupo sin número exacto
+el resto de los directores,grupo,no,Grupo sin número exacto
+un grupo de,grupo,no,Grupo sin número exacto
+grupo minoritario,grupo,no,Grupo sin número exacto
+un miembro,uno,no,Un miembro identificado como individuo
+un codirector,uno,no,Un miembro identificado como individuo
+un codirectora,uno,no,Un miembro identificado como individuo
+un director,uno,no,Un miembro identificado como individuo
+un directora,uno,no,Un miembro identificado como individuo
+una codirectora,uno,no,Un miembro identificado como individuo
+una directora,uno,no,Un miembro identificado como individuo
+uno de los miembros,uno,no,Un miembro identificado como individuo
+uno de los codirectores,uno,no,Un miembro identificado como individuo
+uno de los directores,uno,no,Un miembro identificado como individuo
+otro miembro,uno,no,Un miembro identificado como individuo
+otro codirector,uno,no,Un miembro identificado como individuo
+otro director,uno,no,Un miembro identificado como individuo
+dos miembros,conteo,no,Número explícito de miembros (los números en cifras no están en los tokens)
+dos codirectores,conteo,no,Número explícito de miembros (los números en cifras no están en los tokens)
+dos directores,conteo,no,Número explícito de miembros (los números en cifras no están en los tokens)
+tres miembros,conteo,no,Número explícito de miembros (los números en cifras no están en los tokens)
+tres codirectores,conteo,no,Número explícito de miembros (los números en cifras no están en los tokens)
+tres directores,conteo,no,Número explícito de miembros (los números en cifras no están en los tokens)
+cuatro miembros,conteo,no,Número explícito de miembros (los números en cifras no están en los tokens)
+cuatro codirectores,conteo,no,Número explícito de miembros (los números en cifras no están en los tokens)
+cuatro directores,conteo,no,Número explícito de miembros (los números en cifras no están en los tokens)
+cinco miembros,conteo,no,Número explícito de miembros (los números en cifras no están en los tokens)
+cinco codirectores,conteo,no,Número explícito de miembros (los números en cifras no están en los tokens)
+cinco directores,conteo,no,Número explícito de miembros (los números en cifras no están en los tokens)
+seis miembros,conteo,no,Número explícito de miembros (los números en cifras no están en los tokens)
+seis codirectores,conteo,no,Número explícito de miembros (los números en cifras no están en los tokens)
+seis directores,conteo,no,Número explícito de miembros (los números en cifras no están en los tokens)
+votaron,voto,no,Verbo o sustantivo de votación explícita
+votó,voto,no,Verbo o sustantivo de votación explícita
+voto,voto,no,Verbo o sustantivo de votación explícita
+votos,voto,no,Verbo o sustantivo de votación explícita

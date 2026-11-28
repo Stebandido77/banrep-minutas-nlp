@@ -1,0 +1,5 @@
+pattern_id,regex,requires_in_sentence,description,example,reviewed,note
+conteo_miembros,\b(?:\d+|un|una|uno|dos|tres|cuatro|cinco|seis|siete)\s+(?:de\s+(?:los|las|sus|estos|estas|esos)\s+)?(?:\w+\s+)?(?:miembros?|director(?:es|as?)?|codirector(?:es|as?)?)\b,(?:\bvot\w*|\ba favor\b|\ben favor\b|\brespald\w*|\bfavoreci\w*|\bse inclin\w*|\bprefiri\w*|\bapoy\w*),"Un número (en cifra o en palabra, de uno a siete) seguido de miembros, directores o codirectores, en una oración que también habla de votar o de estar a favor",cinco directores votaron por; cuatro de los miembros de la Junta votaron; un director votó,no,
+conteo_restantes,\b(?:los|las)\s+(?:\d+|un|una|uno|dos|tres|cuatro|cinco|seis|siete)\s+restantes\b,(?:\bvot\w*|\ba favor\b|\ben favor\b|\brespald\w*|\bfavoreci\w*|\bse inclin\w*|\bprefiri\w*|\bapoy\w*),«Los N restantes» en una oración de votación,los 3 restantes votaron por mantenerla,no,
+marcador,\bvotacion\s+(?:de\s+)?\d\s*(?:-|a|contra)\s*\d\b,,"Marcador de la votación (4-3, 5 a 2)",con votación 4-3,no,
+numero_votos,\b(?:\d+|un|una|uno|dos|tres|cuatro|cinco|seis|siete)\s+votos\b,,Número de votos,por mayoría de cinco votos,no,

@@ -1,0 +1,101 @@
+term,category,source,n_minutes_core,n_minutes_full,first_year_core,last_year_core,external_reference,reviewed
+tasa de interés de política,instrumento,candidato_manual,50,56,2012,2026,,no
+tasa de política,instrumento,ngrama_frecuente_nucleo,32,47,2017,2026,,no
+tasa de política monetaria,instrumento,candidato_manual,9,10,2020,2025,,no
+tasa de intervención,instrumento,ngrama_frecuente_nucleo,26,30,2012,2023,,no
+tasa de interés de intervención,instrumento,candidato_manual,84,84,2012,2024,,no
+tasa de interés real,instrumento,candidato_manual,33,39,2014,2026,,no
+tasa real,instrumento,candidato_manual,4,8,2013,2026,,no
+tasa neutral,instrumento,candidato_manual,2,2,2016,2016,,no
+tasa de interés neutral,instrumento,candidato_manual,6,6,2022,2026,,no
+postura de política,instrumento,ngrama_frecuente_nucleo,19,20,2012,2026,,no
+postura monetaria,instrumento,ngrama_frecuente_nucleo,11,12,2012,2026,,no
+política monetaria expansiva,instrumento,candidato_manual,1,7,2013,2013,,no
+política monetaria contractiva,instrumento,candidato_manual,3,3,2024,2025,,no
+estímulo monetario,instrumento,ngrama_frecuente_nucleo,9,17,2013,2022,,no
+transmisión,instrumento,ngrama_frecuente_nucleo,22,34,2012,2023,,no
+mecanismo de transmisión,instrumento,candidato_manual,1,1,2021,2021,,no
+liquidez,instrumento,ngrama_frecuente_nucleo,29,39,2012,2026,,no
+encaje,instrumento,candidato_manual,1,1,2025,2025,,no
+normalización,instrumento,ngrama_frecuente_nucleo,13,24,2013,2023,,no
+operaciones de mercado abierto,instrumento,candidato_manual,0,3,,,,no
+inflación básica,inflación,ngrama_frecuente_nucleo,60,108,2012,2026,,no
+inflación total,inflación,ngrama_frecuente_nucleo,29,49,2013,2026,,no
+inflación sin alimentos,inflación,candidato_manual,8,26,2012,2024,,no
+inflación de bienes,inflación,candidato_manual,1,2,2018,2018,,no
+inflación de servicios,inflación,candidato_manual,5,11,2024,2026,,no
+inflación de regulados,inflación,candidato_manual,3,10,2018,2024,,no
+regulados,inflación,ngrama_frecuente_nucleo,34,104,2012,2026,,no
+expectativas de inflación,inflación,ngrama_frecuente_nucleo,101,117,2012,2026,,no
+meta de inflación,inflación,ngrama_frecuente_nucleo,38,40,2012,2026,,no
+rango meta,inflación,ngrama_frecuente_nucleo,24,34,2012,2025,,no
+convergencia,inflación,ngrama_frecuente_nucleo,58,76,2013,2026,,no
+indexación,inflación,ngrama_frecuente_nucleo,32,42,2015,2026,,no
+presiones inflacionarias,inflación,ngrama_frecuente_nucleo,29,41,2012,2026,,no
+choques de oferta,inflación,ngrama_frecuente_nucleo,27,35,2012,2026,,no
+choque de oferta,inflación,candidato_manual,5,6,2013,2026,,no
+persistencia,inflación,ngrama_frecuente_nucleo,30,37,2013,2026,,no
+efectos de segunda ronda,inflación,candidato_manual,1,1,2026,2026,,no
+desanclaje,inflación,ngrama_frecuente_nucleo,11,12,2015,2026,,no
+anclaje,inflación,ngrama_frecuente_nucleo,9,9,2014,2018,,no
+desinflación,inflación,candidato_manual,6,6,2016,2025,,no
+ipc,inflación,ngrama_frecuente_nucleo,11,41,2013,2025,,no
+traspaso,inflación,candidato_manual,3,12,2015,2016,,no
+deflación,inflación,candidato_manual,0,3,,,,no
+brecha del producto,actividad,ngrama_frecuente_nucleo,22,22,2012,2025,,no
+producto potencial,actividad,candidato_manual,1,2,2025,2025,,no
+crecimiento potencial,actividad,candidato_manual,3,7,2012,2026,,no
+pib,actividad,ngrama_frecuente_nucleo,49,104,2012,2026,,no
+demanda interna,actividad,ngrama_frecuente_nucleo,57,87,2012,2026,,no
+demanda agregada,actividad,ngrama_frecuente_nucleo,18,28,2013,2026,,no
+excesos de capacidad,actividad,ngrama_frecuente_nucleo,16,22,2013,2022,,no
+exceso de capacidad,actividad,candidato_manual,2,2,2012,2021,,no
+capacidad productiva,actividad,ngrama_frecuente_nucleo,18,32,2012,2026,,no
+capacidad instalada,actividad,ngrama_frecuente_nucleo,12,13,2012,2021,,no
+desaceleración,actividad,ngrama_frecuente_nucleo,48,75,2012,2025,,no
+recesión,actividad,candidato_manual,4,13,2012,2013,,no
+cuenta corriente,externo,ngrama_frecuente_nucleo,54,85,2015,2026,,no
+déficit en la cuenta corriente,externo,candidato_manual,17,34,2015,2026,,no
+déficit de la cuenta corriente,externo,candidato_manual,8,30,2015,2025,,no
+déficit de cuenta corriente,externo,candidato_manual,11,15,2015,2022,,no
+términos de intercambio,externo,ngrama_frecuente_nucleo,33,64,2012,2021,,no
+balanza de pagos,externo,ngrama_frecuente_nucleo,29,37,2015,2026,,no
+prima de riesgo,externo,ngrama_frecuente_nucleo,10,22,2022,2026,,no
+primas de riesgo,externo,ngrama_frecuente_nucleo,19,50,2012,2025,,no
+tasa de cambio,externo,ngrama_frecuente_nucleo,31,48,2015,2026,,no
+devaluación,externo,ngrama_frecuente_nucleo,25,27,2013,2025,,no
+depreciación,externo,ngrama_frecuente_nucleo,17,44,2013,2024,,no
+apreciación,externo,ngrama_frecuente_nucleo,14,31,2013,2026,,no
+flujos de capital,externo,candidato_manual,5,13,2017,2025,,no
+reserva federal,externo,ngrama_frecuente_nucleo,12,47,2013,2026,,no
+fed,externo,ngrama_frecuente_nucleo,8,31,2013,2024,,no
+economías emergentes,externo,ngrama_frecuente_nucleo,18,46,2012,2023,,no
+condiciones financieras internacionales,externo,ngrama_frecuente_nucleo,16,24,2012,2025,,no
+financiamiento externo,externo,candidato_manual,7,30,2013,2022,,no
+condiciones financieras,financiero,ngrama_frecuente_nucleo,30,43,2012,2026,,no
+cartera,financiero,ngrama_frecuente_nucleo,23,57,2012,2025,,no
+crédito,financiero,ngrama_frecuente_nucleo,45,74,2012,2026,,no
+deuda pública,financiero,ngrama_frecuente_nucleo,26,86,2012,2026,,no
+tes,financiero,ngrama_frecuente_nucleo,9,36,2012,2026,,no
+estabilidad financiera,financiero,candidato_manual,3,7,2020,2025,,no
+sistema financiero,financiero,ngrama_frecuente_nucleo,15,17,2012,2024,,no
+apalancamiento,financiero,candidato_manual,2,2,2012,2013,,no
+endeudamiento,financiero,candidato_manual,5,20,2012,2026,,no
+curva de rendimientos,financiero,candidato_manual,0,1,,,,no
+déficit fiscal,fiscal,ngrama_frecuente_nucleo,12,12,2021,2026,,no
+regla fiscal,fiscal,candidato_manual,5,7,2023,2025,,no
+consolidación fiscal,fiscal,candidato_manual,2,3,2013,2025,,no
+sostenibilidad fiscal,fiscal,candidato_manual,2,4,2024,2025,,no
+política fiscal,fiscal,candidato_manual,4,6,2017,2026,,no
+reforma tributaria,fiscal,candidato_manual,6,12,2013,2016,,no
+mercado laboral,laboral,ngrama_frecuente_nucleo,32,71,2012,2026,,no
+desempleo,laboral,ngrama_frecuente_nucleo,25,76,2012,2026,,no
+tasa de desempleo,laboral,ngrama_frecuente_nucleo,18,63,2012,2026,,no
+salario mínimo,laboral,ngrama_frecuente_nucleo,28,28,2018,2026,,no
+informalidad,laboral,candidato_manual,3,4,2024,2025,,no
+balance de riesgos,análisis,ngrama_frecuente_nucleo,36,37,2012,2026,,no
+horizonte de política,análisis,ngrama_frecuente_nucleo,24,27,2013,2023,,no
+credibilidad,análisis,ngrama_frecuente_nucleo,23,23,2015,2026,,no
+pronósticos,análisis,ngrama_frecuente_nucleo,19,42,2012,2026,,no
+escenario macroeconómico,análisis,candidato_manual,2,2,2021,2024,,no
+sesgo,análisis,candidato_manual,3,6,2015,2026,,no

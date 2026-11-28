@@ -1,0 +1,13 @@
+lexicon,variant,mean_pre,mean_focal,mean_post,focal_minus_pre,post_minus_focal,sign_focal_minus_pre,sign_post_minus_focal,order,same_as_full_lexicon
+full_lexicon,core_clean,3.6797,2.9406,2.8192,-0.7391,-0.1214,-,-,pre > focal > post,True
+manual_only,core_clean,0.6351,0.5254,0.5459,-0.1097,0.0205,-,+,pre > post > focal,False
+corpus_only,core_clean,3.1321,2.5664,2.3321,-0.5657,-0.2343,-,-,pre > focal > post,True
+full_lexicon,core_all,3.6449,2.9911,2.8192,-0.6538,-0.1720,-,-,pre > focal > post,True
+manual_only,core_all,0.6935,0.6345,0.5459,-0.0590,-0.0886,-,-,pre > focal > post,True
+corpus_only,core_all,3.0367,2.5038,2.3321,-0.5329,-0.1718,-,-,pre > focal > post,True
+full_lexicon,full_clean,2.8085,2.9858,3.0973,0.1772,0.1115,+,+,post > focal > pre,True
+manual_only,full_clean,0.3742,0.5380,0.5046,0.1637,-0.0334,+,-,focal > post > pre,False
+corpus_only,full_clean,2.5087,2.6166,2.6708,0.1079,0.0542,+,+,post > focal > pre,True
+full_lexicon,full_all,2.7379,2.9582,3.0700,0.2203,0.1119,+,+,post > focal > pre,True
+manual_only,full_all,0.3762,0.5892,0.4999,0.2130,-0.0893,+,-,focal > post > pre,False
+corpus_only,full_all,2.4325,2.5279,2.6474,0.0955,0.1195,+,+,post > focal > pre,True

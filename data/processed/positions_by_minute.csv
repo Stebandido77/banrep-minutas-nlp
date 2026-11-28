@@ -1,0 +1,434 @@
+minute_id,expression,category,count
+minutas-01-2015,algunos miembros,grupo,1
+minutas-01-2015,un miembro,uno,1
+minutas-01-2015,otro miembro,uno,1
+minutas-01-2016,por mayoría,mayoria,1
+minutas-01-2016,la mayoría de los miembros,mayoria,1
+minutas-01-2016,los demás miembros,grupo,1
+minutas-01-2017,por mayoría,mayoria,1
+minutas-01-2017,la mayoría de los miembros,mayoria,1
+minutas-01-2017,un grupo de,grupo,1
+minutas-01-2017,cuatro miembros,conteo,1
+minutas-01-2017,votaron,voto,1
+minutas-01-2017,votó,voto,1
+minutas-01-2017,voto,voto,1
+minutas-01-2018,todos los miembros,unanimidad,1
+minutas-01-2018,por mayoría,mayoria,1
+minutas-01-2018,votaron,voto,2
+minutas-01-2018,votó,voto,1
+minutas-01-2018,voto,voto,1
+minutas-01-2019,por unanimidad,unanimidad,1
+minutas-01-2019,varios miembros,grupo,1
+minutas-02-2015,algunos miembros,grupo,1
+minutas-02-2015,uno de los miembros,uno,1
+minutas-02-2016,la mayoría de los miembros,mayoria,1
+minutas-02-2016,los demás miembros,grupo,1
+minutas-02-2017,por mayoría,mayoria,1
+minutas-02-2017,grupo minoritario,grupo,1
+minutas-02-2017,un director,uno,1
+minutas-02-2017,votaron,voto,1
+minutas-02-2017,votó,voto,2
+minutas-02-2017,voto,voto,2
+minutas-03-2015,algunos miembros,grupo,1
+minutas-03-2016,la mayoría de los miembros,mayoria,1
+minutas-03-2016,los demás miembros,grupo,1
+minutas-03-2017,por mayoría,mayoria,1
+minutas-03-2017,un miembro,uno,3
+minutas-03-2017,votó,voto,4
+minutas-03-2017,voto,voto,4
+minutas-03-2019,por unanimidad,unanimidad,1
+minutas-04-2014,por mayoría,mayoria,1
+minutas-04-2014,la mayoría de los miembros,mayoria,1
+minutas-04-2014,un miembro,uno,1
+minutas-04-2015,algunos miembros,grupo,2
+minutas-04-2015,otros miembros,grupo,1
+minutas-04-2015,un miembro,uno,1
+minutas-04-2016,por mayoría,mayoria,1
+minutas-04-2016,la mayoría de los miembros,mayoria,1
+minutas-04-2016,otros miembros,grupo,1
+minutas-04-2016,uno de los miembros,uno,1
+minutas-04-2017,todos los miembros,unanimidad,1
+minutas-04-2017,por mayoría,mayoria,1
+minutas-04-2017,otros directores,grupo,1
+minutas-04-2017,cuatro miembros,conteo,1
+minutas-04-2017,cuatro directores,conteo,1
+minutas-04-2017,votaron,voto,2
+minutas-04-2018,por unanimidad,unanimidad,1
+minutas-04-2018,unos directores,grupo,2
+minutas-04-2019,por unanimidad,unanimidad,1
+minutas-04-2019,algunos directores,grupo,1
+minutas-05-2014,por unanimidad,unanimidad,1
+minutas-05-2014,algunos miembros,grupo,1
+minutas-05-2014,varios directores,grupo,1
+minutas-05-2016,la mayoría de los miembros,mayoria,2
+minutas-05-2016,otros miembros,grupo,1
+minutas-05-2017,por mayoría,mayoria,1
+minutas-05-2017,un director,uno,1
+minutas-05-2017,tres miembros,conteo,1
+minutas-05-2017,cuatro miembros,conteo,1
+minutas-05-2017,votaron,voto,3
+minutas-06-2014,por unanimidad,unanimidad,1
+minutas-06-2014,algunos miembros,grupo,1
+minutas-06-2014,varios miembros,grupo,1
+minutas-06-2016,la mayoría de los miembros,mayoria,1
+minutas-06-2016,un miembro,uno,1
+minutas-06-2017,tres miembros,conteo,1
+minutas-06-2017,cuatro miembros,conteo,2
+minutas-06-2017,votaron,voto,3
+minutas-06-2018,todos los miembros,unanimidad,1
+minutas-06-2018,algunos directores,grupo,1
+minutas-06-2018,varios directores,grupo,1
+minutas-06-2019,unánime,unanimidad,1
+minutas-07-2015,por mayoría,mayoria,1
+minutas-07-2016,la mayoría de los directores,mayoria,1
+minutas-07-2016,otro miembro,uno,1
+minutas-07-2016,votó,voto,2
+minutas-07-2016,voto,voto,2
+minutas-07-2017,un miembro,uno,1
+minutas-07-2017,seis miembros,conteo,1
+minutas-07-2017,votaron,voto,1
+minutas-07-2017,votó,voto,2
+minutas-07-2017,voto,voto,2
+minutas-07-2018,varios directores,grupo,1
+minutas-08-2014,por mayoría,mayoria,2
+minutas-08-2014,unos miembros,grupo,1
+minutas-08-2014,unos directores,grupo,1
+minutas-08-2014,otro director,uno,1
+minutas-08-2014,votaron,voto,1
+minutas-08-2016,por mayoría,mayoria,1
+minutas-08-2016,la mayoría de los miembros,mayoria,1
+minutas-08-2016,un miembro,uno,1
+minutas-08-2016,un director,uno,1
+minutas-08-2016,otro miembro,uno,1
+minutas-08-2016,seis miembros,conteo,1
+minutas-08-2016,votó,voto,2
+minutas-08-2016,voto,voto,2
+minutas-08-2017,un miembro,uno,1
+minutas-08-2017,dos miembros,conteo,1
+minutas-08-2017,cuatro miembros,conteo,1
+minutas-08-2017,seis miembros,conteo,1
+minutas-08-2017,votaron,voto,3
+minutas-08-2017,votó,voto,2
+minutas-08-2017,voto,voto,2
+minutas-09-2015,por unanimidad,unanimidad,1
+minutas-09-2015,todos los miembros,unanimidad,1
+minutas-09-2016,uno de los miembros,uno,2
+minutas-09-2017,dos miembros,conteo,1
+minutas-09-2017,cinco miembros,conteo,1
+minutas-09-2017,votaron,voto,3
+minutas-09-2018,varios directores,grupo,1
+minutas-10-2014,por unanimidad,unanimidad,1
+minutas-10-2015,la mayoría de los miembros,mayoria,2
+minutas-10-2015,otros directores,grupo,1
+minutas-10-2015,un miembro,uno,1
+minutas-10-2016,algunos miembros,grupo,1
+minutas-10-2016,un miembro,uno,1
+minutas-10-2017,por mayoría,mayoria,1
+minutas-10-2017,algunos miembros,grupo,1
+minutas-10-2017,otros miembros,grupo,1
+minutas-10-2017,dos miembros,conteo,1
+minutas-10-2017,votaron,voto,3
+minutas-11-2015,todos los miembros,unanimidad,1
+minutas-11-2015,la mayoría de los miembros,mayoria,1
+minutas-11-2015,los demás miembros,grupo,1
+minutas-11-2015,uno de los miembros,uno,1
+minutas-11-2016,por mayoría,mayoria,1
+minutas-11-2016,dos miembros,conteo,1
+minutas-11-2016,votaron,voto,3
+minutas-12-2014,por unanimidad,unanimidad,1
+minutas-12-2015,por mayoría,mayoria,1
+minutas-12-2015,la mayoría de los miembros,mayoria,1
+minutas-12-2015,los demás miembros,grupo,1
+minutas-12-2016,por mayoría,mayoria,1
+minutas-12-2016,la mayoría de los miembros,mayoria,1
+minutas-12-2016,otros miembros,grupo,1
+minutas-12-2016,cuatro miembros,conteo,1
+minutas-12-2016,votaron,voto,2
+minutas-12-2017,por unanimidad,unanimidad,2
+minutas-12-2018,por unanimidad,unanimidad,1
+minutas-12-2018,algunos directores,grupo,2
+minutas-12-2018,otros directores,grupo,1
+minutas-12-2018,unos directores,grupo,1
+minutas-12-2018,un director,uno,1
+minutas-agosto-2012,por unanimidad,unanimidad,2
+minutas-august-2013,por mayoría,mayoria,1
+minutas-august-2013,la mayoría de los miembros,mayoria,1
+minutas-august-2013,otros miembros,grupo,1
+minutas-banrep-19-12-2023,dos directores,conteo,1
+minutas-banrep-19-12-2023,cinco directores,conteo,1
+minutas-banrep-19-12-2023,votaron,voto,4
+minutas-banrep-28-04-2023,un miembro,uno,1
+minutas-banrep-28-04-2023,un director,uno,1
+minutas-banrep-28-04-2023,votaron,voto,1
+minutas-banrep-28-04-2023,votó,voto,1
+minutas-banrep-28-04-2023,voto,voto,1
+minutas-banrep-29-09-2023,cinco directores,conteo,1
+minutas-banrep-29-09-2023,votaron,voto,3
+minutas-banrep-30-03-2023,por unanimidad,unanimidad,1
+minutas-banrep-30-03-2023,unánime,unanimidad,1
+minutas-banrep-30-03-2023,algunos directores,grupo,1
+minutas-banrep-30-03-2023,otros directores,grupo,1
+minutas-banrep-30-06-2023,unánime,unanimidad,1
+minutas-banrep-31-07-2023,por unanimidad,unanimidad,1
+minutas-banrep-31-10-2023,unánime,unanimidad,1
+minutas-banrep-31-10-2023,los demás directores,grupo,1
+minutas-banrep-31-10-2023,uno de los directores,uno,1
+minutas-banrep-31-10-2023,dos directores,conteo,2
+minutas-banrep-31-10-2023,cinco directores,conteo,2
+minutas-banrep-31-10-2023,votaron,voto,4
+minutas-banrep-31-10-2023,votó,voto,1
+minutas-banrep-31-10-2023,voto,voto,1
+minutas-banrep-abril-2024,un grupo de,grupo,1
+minutas-banrep-abril-2024,cinco directores,conteo,1
+minutas-banrep-abril-2024,votaron,voto,1
+minutas-banrep-abril-2024,votó,voto,4
+minutas-banrep-abril-2024,voto,voto,4
+minutas-banrep-abril-2025,por unanimidad,unanimidad,2
+minutas-banrep-abril-2025,algunos miembros,grupo,1
+minutas-banrep-abril-2025,algunos directores,grupo,1
+minutas-banrep-abril-2026,por unanimidad,unanimidad,1
+minutas-banrep-abril-2026,un grupo de,grupo,1
+minutas-banrep-abril-2026,otro miembro,uno,1
+minutas-banrep-abril-2026,dos directores,conteo,1
+minutas-banrep-abril-2026,cuatro directores,conteo,1
+minutas-banrep-diciembre-2024,los demás miembros,grupo,1
+minutas-banrep-diciembre-2024,cinco directores,conteo,1
+minutas-banrep-diciembre-2024,votaron,voto,1
+minutas-banrep-diciembre-2024,votó,voto,2
+minutas-banrep-diciembre-2024,voto,voto,2
+minutas-banrep-diciembre-2025,todos los miembros,unanimidad,1
+minutas-banrep-diciembre-2025,todos los codirectores,unanimidad,1
+minutas-banrep-diciembre-2025,algunos codirectores,grupo,1
+minutas-banrep-diciembre-2025,cuatro directores,conteo,1
+minutas-banrep-diciembre-2025,votaron,voto,3
+minutas-banrep-diciembre-2025,votó,voto,1
+minutas-banrep-diciembre-2025,voto,voto,1
+minutas-banrep-enero-2024,todos los miembros,unanimidad,1
+minutas-banrep-enero-2024,cinco directores,conteo,1
+minutas-banrep-enero-2024,votaron,voto,3
+minutas-banrep-enero-2025,por mayoría,mayoria,1
+minutas-banrep-enero-2025,otro director,uno,1
+minutas-banrep-enero-2025,cinco directores,conteo,1
+minutas-banrep-enero-2025,votaron,voto,1
+minutas-banrep-enero-2025,votó,voto,4
+minutas-banrep-enero-2025,voto,voto,4
+minutas-banrep-enero-2026,la mayoría de los miembros,mayoria,1
+minutas-banrep-enero-2026,un miembro,uno,1
+minutas-banrep-enero-2026,votaron,voto,1
+minutas-banrep-enero-2026,votó,voto,2
+minutas-banrep-enero-2026,voto,voto,2
+minutas-banrep-julio-2024,unánime,unanimidad,1
+minutas-banrep-julio-2024,los demás miembros,grupo,1
+minutas-banrep-julio-2024,cinco directores,conteo,1
+minutas-banrep-julio-2024,votaron,voto,2
+minutas-banrep-julio-2025,cuatro miembros,conteo,1
+minutas-banrep-julio-2025,votaron,voto,2
+minutas-banrep-julio-2025,votó,voto,1
+minutas-banrep-julio-2025,voto,voto,1
+minutas-banrep-julio-2026,la mayoría de los miembros,mayoria,1
+minutas-banrep-julio-2026,algunos codirectores,grupo,1
+minutas-banrep-julio-2026,un director,uno,1
+minutas-banrep-julio-2026,uno de los codirectores,uno,1
+minutas-banrep-julio-2026,tres directores,conteo,1
+minutas-banrep-julio-2026,votaron,voto,1
+minutas-banrep-julio-2026,votó,voto,1
+minutas-banrep-julio-2026,voto,voto,1
+minutas-banrep-junio-2024,todos los miembros,unanimidad,1
+minutas-banrep-junio-2024,todos los directores,unanimidad,1
+minutas-banrep-junio-2024,cuatro directores,conteo,1
+minutas-banrep-junio-2024,votaron,voto,2
+minutas-banrep-junio-2024,votó,voto,1
+minutas-banrep-junio-2024,voto,voto,1
+minutas-banrep-junio-2025,un director,uno,1
+minutas-banrep-junio-2025,cuatro miembros,conteo,1
+minutas-banrep-junio-2025,votaron,voto,2
+minutas-banrep-junio-2025,votó,voto,2
+minutas-banrep-junio-2025,voto,voto,2
+minutas-banrep-junio-2026,la mayoría de los miembros,mayoria,1
+minutas-banrep-junio-2026,votaron,voto,1
+minutas-banrep-junio-2026,votó,voto,2
+minutas-banrep-junio-2026,voto,voto,2
+minutas-banrep-marzo-2024,los demás miembros,grupo,1
+minutas-banrep-marzo-2024,un director,uno,1
+minutas-banrep-marzo-2024,otro director,uno,1
+minutas-banrep-marzo-2024,cinco directores,conteo,1
+minutas-banrep-marzo-2024,votaron,voto,2
+minutas-banrep-marzo-2024,votó,voto,3
+minutas-banrep-marzo-2024,voto,voto,3
+minutas-banrep-marzo-2025,cuatro directores,conteo,1
+minutas-banrep-marzo-2025,votaron,voto,3
+minutas-banrep-marzo-2026,la mayoría de los miembros,mayoria,1
+minutas-banrep-marzo-2026,votaron,voto,1
+minutas-banrep-marzo-2026,votó,voto,2
+minutas-banrep-marzo-2026,voto,voto,2
+minutas-banrep-octubre-2024,uno de los codirectores,uno,1
+minutas-banrep-octubre-2024,cuatro directores,conteo,1
+minutas-banrep-octubre-2024,votaron,voto,2
+minutas-banrep-octubre-2024,votó,voto,1
+minutas-banrep-octubre-2024,voto,voto,1
+minutas-banrep-octubre-2025,todos los miembros,unanimidad,1
+minutas-banrep-octubre-2025,la mayoría de los miembros,mayoria,1
+minutas-banrep-octubre-2025,varios miembros,grupo,1
+minutas-banrep-octubre-2025,un director,uno,1
+minutas-banrep-octubre-2025,cuatro miembros,conteo,1
+minutas-banrep-octubre-2025,votaron,voto,3
+minutas-banrep-octubre-2025,votó,voto,1
+minutas-banrep-octubre-2025,voto,voto,1
+minutas-banrep-septiembre-2024,uno de los directores,uno,1
+minutas-banrep-septiembre-2024,cuatro miembros,conteo,1
+minutas-banrep-septiembre-2024,votaron,voto,2
+minutas-banrep-septiembre-2025,la mayoría de los miembros,mayoria,1
+minutas-banrep-septiembre-2025,dos miembros,conteo,1
+minutas-banrep-septiembre-2025,cuatro directores,conteo,1
+minutas-banrep-septiembre-2025,votaron,voto,1
+minutas-banrep-septiembre-2025,votó,voto,2
+minutas-banrep-septiembre-2025,voto,voto,2
+minutas-banrep-septiembre-2026,todos los directores,unanimidad,1
+minutas-banrep-septiembre-2026,una mayoría,mayoria,1
+minutas-banrep-septiembre-2026,un director,uno,1
+minutas-banrep-septiembre-2026,votaron,voto,1
+minutas-banrep-septiembre-2026,votó,voto,3
+minutas-banrep-septiembre-2026,voto,voto,3
+minutas-diciembre-2012,la mayoría de los miembros,mayoria,1
+minutas-diciembre-2012,otros miembros,grupo,1
+minutas-diciembre-2012,otro codirector,uno,1
+minutas-enero-2013,la mayoría de los miembros,mayoria,1
+minutas-enero-2013,otros miembros,grupo,1
+minutas-enero-2013,un miembro,uno,1
+minutas-febrero-2013,por unanimidad,unanimidad,1
+minutas-julio-2012,por mayoría,mayoria,1
+minutas-julio-2012,la mayoría de los miembros,mayoria,1
+minutas-julio-2012,otros miembros,grupo,1
+minutas-julio-2013,por unanimidad,unanimidad,1
+minutas-junio-2012,por mayoría,mayoria,1
+minutas-junio-2012,otros directores,grupo,1
+minutas-junio-2012,unos directores,grupo,1
+minutas-junio-2013,por unanimidad,unanimidad,1
+minutas-marzo-2013,por unanimidad,unanimidad,1
+minutas-mayo-2012,por unanimidad,unanimidad,1
+minutas-mayo-2012,unos codirectores,grupo,1
+minutas-mayo-2012,un codirector,uno,1
+minutas-mayo-2013,por unanimidad,unanimidad,1
+minutas-noviembre-2012,otros miembros,grupo,1
+minutas-noviembre-2012,unos miembros,grupo,1
+minutas-noviembre-2013,por unanimidad,unanimidad,1
+minutas-noviembre-2013,otros miembros,grupo,1
+minutas-octubre-2012,por mayoría,mayoria,1
+minutas-octubre-2012,otros miembros,grupo,1
+minutas-octubre-2012,unos miembros,grupo,1
+minutas-octubre-2013,por unanimidad,unanimidad,1
+minutas-octubre-2013,unos miembros,grupo,1
+minutas-reunion-junta-directiva-banco-republica-16-diciembre-2022,todos los directores,unanimidad,1
+minutas-reunion-junta-directiva-banco-republica-16-diciembre-2022,por mayoría,mayoria,1
+minutas-reunion-junta-directiva-banco-republica-16-diciembre-2022,un director,uno,1
+minutas-reunion-junta-directiva-banco-republica-16-diciembre-2022,cuatro directores,conteo,2
+minutas-reunion-junta-directiva-banco-republica-16-diciembre-2022,votaron,voto,2
+minutas-reunion-junta-directiva-banco-republica-16-diciembre-2022,votó,voto,3
+minutas-reunion-junta-directiva-banco-republica-16-diciembre-2022,voto,voto,3
+minutas-reunion-junta-directiva-banco-republica-27-enero-2023,un director,uno,1
+minutas-reunion-junta-directiva-banco-republica-27-enero-2023,votaron,voto,3
+minutas-reunion-junta-directiva-banco-republica-28-octubre-2022,unánime,unanimidad,2
+minutas-reunion-junta-directiva-banco-republica-28-octubre-2022,todos los miembros,unanimidad,1
+minutas-reunion-junta-directiva-banco-republica-28-octubre-2022,todos los directores,unanimidad,1
+minutas-reunion-junta-directiva-banco-republica-28-octubre-2022,algunos directores,grupo,1
+minutas-reunion-junta-directiva-banco-republica-28-octubre-2022,varios directores,grupo,1
+minutas-reunion-junta-directiva-banco-republica-28-octubre-2022,un director,uno,1
+minutas-reunion-junta-directiva-banco-republica-29-julio-2022,todos los miembros,unanimidad,1
+minutas-reunion-junta-directiva-banco-republica-29-julio-2022,un miembro,uno,1
+minutas-reunion-junta-directiva-banco-republica-29-julio-2022,seis directores,conteo,1
+minutas-reunion-junta-directiva-banco-republica-29-julio-2022,votó,voto,1
+minutas-reunion-junta-directiva-banco-republica-29-julio-2022,voto,voto,1
+minutas-reunion-junta-directiva-banco-republica-29-septiembre-2022,un miembro,uno,1
+minutas-reunion-junta-directiva-banco-republica-29-septiembre-2022,seis directores,conteo,2
+minutas-reunion-junta-directiva-banco-republica-29-septiembre-2022,votaron,voto,1
+minutas-reunion-junta-directiva-banco-republica-29-septiembre-2022,votó,voto,2
+minutas-reunion-junta-directiva-banco-republica-29-septiembre-2022,voto,voto,2
+minutas-reunion-junta-directiva-banco-republica-30-junio-2022,unánime,unanimidad,1
+minutas-reunion-junta-directiva-banco-republica-30-junio-2022,algunos directores,grupo,1
+minutas-reunion-junta-directiva-banco-republica-30-junio-2022,un director,uno,1
+minutas-reunion-junta-directiva-banco-republica-30-junio-2022,otro director,uno,1
+minutas-reunion-junta-directiva-del-banco-republica-abril-30-2020,unánime,unanimidad,1
+minutas-reunion-junta-directiva-del-banco-republica-agosto-31-2020,unánime,unanimidad,1
+minutas-reunion-junta-directiva-del-banco-republica-del-17-diciembre-2021,todos los directores,unanimidad,1
+minutas-reunion-junta-directiva-del-banco-republica-del-17-diciembre-2021,por mayoría,mayoria,1
+minutas-reunion-junta-directiva-del-banco-republica-del-17-diciembre-2021,tres miembros,conteo,1
+minutas-reunion-junta-directiva-del-banco-republica-del-17-diciembre-2021,cuatro directores,conteo,1
+minutas-reunion-junta-directiva-del-banco-republica-del-17-diciembre-2021,votaron,voto,3
+minutas-reunion-junta-directiva-del-banco-republica-del-18-diciembre-2020,todos los directores,unanimidad,1
+minutas-reunion-junta-directiva-del-banco-republica-del-18-diciembre-2020,por mayoría,mayoria,1
+minutas-reunion-junta-directiva-del-banco-republica-del-18-diciembre-2020,grupo minoritario,grupo,1
+minutas-reunion-junta-directiva-del-banco-republica-del-18-diciembre-2020,votaron,voto,1
+minutas-reunion-junta-directiva-del-banco-republica-del-26-marzo-2021,por unanimidad,unanimidad,2
+minutas-reunion-junta-directiva-del-banco-republica-del-26-marzo-2021,algunos directores,grupo,2
+minutas-reunion-junta-directiva-del-banco-republica-del-27-noviembre-2020,por unanimidad,unanimidad,1
+minutas-reunion-junta-directiva-del-banco-republica-del-27-noviembre-2020,todos los directores,unanimidad,1
+minutas-reunion-junta-directiva-del-banco-republica-del-28-enero-2022,unánime,unanimidad,1
+minutas-reunion-junta-directiva-del-banco-republica-del-28-enero-2022,por mayoría,mayoria,2
+minutas-reunion-junta-directiva-del-banco-republica-del-28-enero-2022,dos miembros,conteo,1
+minutas-reunion-junta-directiva-del-banco-republica-del-28-enero-2022,dos directores,conteo,1
+minutas-reunion-junta-directiva-del-banco-republica-del-28-enero-2022,votaron,voto,2
+minutas-reunion-junta-directiva-del-banco-republica-del-28-enero-2022,votó,voto,1
+minutas-reunion-junta-directiva-del-banco-republica-del-28-enero-2022,voto,voto,1
+minutas-reunion-junta-directiva-del-banco-republica-del-28-junio-2021,por unanimidad,unanimidad,1
+minutas-reunion-junta-directiva-del-banco-republica-del-28-junio-2021,un miembro,uno,1
+minutas-reunion-junta-directiva-del-banco-republica-del-28-junio-2021,un director,uno,1
+minutas-reunion-junta-directiva-del-banco-republica-del-28-junio-2021,otro director,uno,1
+minutas-reunion-junta-directiva-del-banco-republica-del-29-enero-2021,por mayoría,mayoria,1
+minutas-reunion-junta-directiva-del-banco-republica-del-29-enero-2021,grupo minoritario,grupo,1
+minutas-reunion-junta-directiva-del-banco-republica-del-29-enero-2021,uno de los miembros,uno,1
+minutas-reunion-junta-directiva-del-banco-republica-del-29-enero-2021,votaron,voto,1
+minutas-reunion-junta-directiva-del-banco-republica-del-29-octubre-2021,por unanimidad,unanimidad,1
+minutas-reunion-junta-directiva-del-banco-republica-del-29-octubre-2021,unánime,unanimidad,1
+minutas-reunion-junta-directiva-del-banco-republica-del-29-octubre-2021,una mayoría,mayoria,1
+minutas-reunion-junta-directiva-del-banco-republica-del-29-octubre-2021,algunos miembros,grupo,1
+minutas-reunion-junta-directiva-del-banco-republica-del-29-octubre-2021,otros miembros,grupo,1
+minutas-reunion-junta-directiva-del-banco-republica-del-29-octubre-2021,dos miembros,conteo,1
+minutas-reunion-junta-directiva-del-banco-republica-del-29-octubre-2021,cinco directores,conteo,1
+minutas-reunion-junta-directiva-del-banco-republica-del-29-octubre-2021,votaron,voto,2
+minutas-reunion-junta-directiva-del-banco-republica-del-30-abril-2021,todos los codirectores,unanimidad,1
+minutas-reunion-junta-directiva-del-banco-republica-del-30-abril-2021,por mayoría,mayoria,1
+minutas-reunion-junta-directiva-del-banco-republica-del-30-abril-2021,algunos codirectores,grupo,1
+minutas-reunion-junta-directiva-del-banco-republica-del-30-abril-2021,votó,voto,1
+minutas-reunion-junta-directiva-del-banco-republica-del-30-abril-2021,voto,voto,1
+minutas-reunion-junta-directiva-del-banco-republica-del-30-abril-2021,votos,voto,1
+minutas-reunion-junta-directiva-del-banco-republica-del-30-julio-2021,por mayoría,mayoria,1
+minutas-reunion-junta-directiva-del-banco-republica-del-30-julio-2021,cinco directores,conteo,1
+minutas-reunion-junta-directiva-del-banco-republica-del-30-octubre-2020,por unanimidad,unanimidad,1
+minutas-reunion-junta-directiva-del-banco-republica-del-30-septiembre-2021,por unanimidad,unanimidad,1
+minutas-reunion-junta-directiva-del-banco-republica-del-30-septiembre-2021,unánime,unanimidad,1
+minutas-reunion-junta-directiva-del-banco-republica-del-30-septiembre-2021,todos los directores,unanimidad,1
+minutas-reunion-junta-directiva-del-banco-republica-del-30-septiembre-2021,por mayoría,mayoria,1
+minutas-reunion-junta-directiva-del-banco-republica-del-30-septiembre-2021,tres miembros,conteo,2
+minutas-reunion-junta-directiva-del-banco-republica-del-30-septiembre-2021,cuatro miembros,conteo,1
+minutas-reunion-junta-directiva-del-banco-republica-del-30-septiembre-2021,votaron,voto,3
+minutas-reunion-junta-directiva-del-banco-republica-del-31-marzo-2022,por mayoría,mayoria,1
+minutas-reunion-junta-directiva-del-banco-republica-del-31-marzo-2022,dos miembros,conteo,2
+minutas-reunion-junta-directiva-del-banco-republica-del-31-marzo-2022,cinco directores,conteo,1
+minutas-reunion-junta-directiva-del-banco-republica-del-31-marzo-2022,votaron,voto,3
+minutas-reunion-junta-directiva-del-banco-republica-diciembre-20-2019,unánime,unanimidad,1
+minutas-reunion-junta-directiva-del-banco-republica-enero-31-2020,unánime,unanimidad,1
+minutas-reunion-junta-directiva-del-banco-republica-enero-31-2020,la mayoría de los miembros,mayoria,1
+minutas-reunion-junta-directiva-del-banco-republica-julio-26-2019,unánime,unanimidad,1
+minutas-reunion-junta-directiva-del-banco-republica-julio-26-2019,algunos directores,grupo,1
+minutas-reunion-junta-directiva-del-banco-republica-junio-30-2020,por mayoría,mayoria,1
+minutas-reunion-junta-directiva-del-banco-republica-junio-30-2020,mayoría de la junta,mayoria,1
+minutas-reunion-junta-directiva-del-banco-republica-junio-30-2020,algunos directores,grupo,1
+minutas-reunion-junta-directiva-del-banco-republica-marzo-27-2020,por unanimidad,unanimidad,1
+minutas-reunion-junta-directiva-del-banco-republica-marzo-27-2020,unánime,unanimidad,1
+minutas-reunion-junta-directiva-del-banco-republica-mayo-29-2020,por mayoría,mayoria,1
+minutas-reunion-junta-directiva-del-banco-republica-mayo-29-2020,mayoría de la junta,mayoria,1
+minutas-reunion-junta-directiva-del-banco-republica-mayo-29-2020,grupo minoritario,grupo,1
+minutas-reunion-junta-directiva-del-banco-republica-octubre-31-2019,unánime,unanimidad,1
+minutas-reunion-junta-directiva-del-banco-republica-octubre-31-2019,algunos directores,grupo,1
+minutas-reunion-junta-directiva-del-banco-republica-octubre-31-2019,varios directores,grupo,1
+minutas-reunion-junta-directiva-del-banco-republica-septiembre-23-2019,unánime,unanimidad,1
+minutas-reunion-junta-directiva-del-banco-republica-septiembre-23-2019,algunos directores,grupo,1
+minutas-reunion-junta-directiva-del-banco-republica-septiembre-25-2020,algunos miembros,grupo,1
+minutas-reunion-junta-directiva-del-banco-republica-septiembre-25-2020,tres directores,conteo,1
+minutas-reunion-junta-directiva-del-banco-republica-septiembre-25-2020,votaron,voto,2
+minutas-reunion-junta-directiva-del-banco-republica-septiembre-25-2020,votó,voto,1
+minutas-reunion-junta-directiva-del-banco-republica-septiembre-25-2020,voto,voto,1
+minutas-septiembre-2012,por mayoría,mayoria,1
+minutas-septiembre-2012,otros miembros,grupo,1
+minutas-septiembre-2012,unos miembros,grupo,1
+minutas-septiembre-2013,por unanimidad,unanimidad,1
